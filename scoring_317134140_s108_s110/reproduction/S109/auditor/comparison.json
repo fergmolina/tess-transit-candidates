@@ -1,0 +1,573 @@
+{
+  "comparison_utc": "2026-12-04T22:18:19.319055+00:00",
+  "top_level_fields": 22,
+  "top_level_key_sets_equal": true,
+  "top_level_comparison": {
+    "alias_hits": true,
+    "clause_a": true,
+    "clause_b": true,
+    "config_sha256": true,
+    "depth_ppm": true,
+    "helper_sha256": true,
+    "lc_file": true,
+    "lc_sha256": true,
+    "n_cadences": true,
+    "n_eligible": true,
+    "n_null": true,
+    "n_predicted": true,
+    "outcome": true,
+    "provenance": true,
+    "script_sha256": true,
+    "sector": true,
+    "sigma_ppm": false,
+    "software": true,
+    "spoc_pipeline_field": true,
+    "toi_mask_removed": true,
+    "top3": false,
+    "version": true
+  },
+  "leaf_comparison": [
+    {
+      "path": "/alias_hits",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": [],
+      "reproduction": [],
+      "equal": true
+    },
+    {
+      "path": "/clause_a",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "A_CONSISTENT",
+      "reproduction": "A_CONSISTENT",
+      "equal": true
+    },
+    {
+      "path": "/clause_b",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "B_NOT_TOP3",
+      "reproduction": "B_NOT_TOP3",
+      "equal": true
+    },
+    {
+      "path": "/config_sha256",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "15ee54949875d1b6f5b8e9026916921d82d984d59649adc0db4cfe4f44e32ffd",
+      "reproduction": "15ee54949875d1b6f5b8e9026916921d82d984d59649adc0db4cfe4f44e32ffd",
+      "equal": true
+    },
+    {
+      "path": "/depth_ppm",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 207.0728665077848,
+      "reproduction": 207.0728665077848,
+      "equal": true,
+      "difference": 0.0
+    },
+    {
+      "path": "/helper_sha256/search_pipeline",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "34e56bb1016ac31c45c73aed4115301cdcbab46977363dbb57ab060178ef2415",
+      "reproduction": "34e56bb1016ac31c45c73aed4115301cdcbab46977363dbb57ab060178ef2415",
+      "equal": true
+    },
+    {
+      "path": "/helper_sha256/tsearch",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "3b691ffc47054cb898b199fa19f0e952a04c3574833de0154eb03ae9bbe54b05",
+      "reproduction": "3b691ffc47054cb898b199fa19f0e952a04c3574833de0154eb03ae9bbe54b05",
+      "equal": true
+    },
+    {
+      "path": "/lc_file",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "tess2026277215959-s0109-0000000317134140-0311-s_lc.fits",
+      "reproduction": "tess2026277215959-s0109-0000000317134140-0311-s_lc.fits",
+      "equal": true
+    },
+    {
+      "path": "/lc_sha256",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "ff23e2451a07453880be2c632a1126d64a8d43bfb832d48bb0ba9557afd98aa1",
+      "reproduction": "ff23e2451a07453880be2c632a1126d64a8d43bfb832d48bb0ba9557afd98aa1",
+      "equal": true
+    },
+    {
+      "path": "/n_cadences",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 10964,
+      "reproduction": 10964,
+      "equal": true,
+      "difference": 0
+    },
+    {
+      "path": "/n_eligible",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 25,
+      "reproduction": 25,
+      "equal": true,
+      "difference": 0
+    },
+    {
+      "path": "/n_null",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 200,
+      "reproduction": 200,
+      "equal": true,
+      "difference": 0
+    },
+    {
+      "path": "/n_predicted",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 47,
+      "reproduction": 47,
+      "equal": true,
+      "difference": 0
+    },
+    {
+      "path": "/outcome",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "PARTIAL",
+      "reproduction": "PARTIAL",
+      "equal": true
+    },
+    {
+      "path": "/provenance/BJDREFF",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "0.0",
+      "reproduction": "0.0",
+      "equal": true
+    },
+    {
+      "path": "/provenance/BJDREFI",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "2457000",
+      "reproduction": "2457000",
+      "equal": true
+    },
+    {
+      "path": "/provenance/CAMERA",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "2",
+      "reproduction": "2",
+      "equal": true
+    },
+    {
+      "path": "/provenance/CCD",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "2",
+      "reproduction": "2",
+      "equal": true
+    },
+    {
+      "path": "/provenance/DATA_REL",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "147",
+      "reproduction": "147",
+      "equal": true
+    },
+    {
+      "path": "/provenance/DATE",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "2026-11-19",
+      "reproduction": "2026-11-19",
+      "equal": true
+    },
+    {
+      "path": "/provenance/ORIGIN",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "NASA/Ames",
+      "reproduction": "NASA/Ames",
+      "equal": true
+    },
+    {
+      "path": "/provenance/PROCVER",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "spoc-6.1.1-20261030",
+      "reproduction": "spoc-6.1.1-20261030",
+      "equal": true
+    },
+    {
+      "path": "/provenance/SECTOR",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "109",
+      "reproduction": "109",
+      "equal": true
+    },
+    {
+      "path": "/provenance/TICID",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "317134140",
+      "reproduction": "317134140",
+      "equal": true
+    },
+    {
+      "path": "/provenance/TIMEREF",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "SOLARSYSTEM",
+      "reproduction": "SOLARSYSTEM",
+      "equal": true
+    },
+    {
+      "path": "/provenance/TIMESYS",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "TDB",
+      "reproduction": "TDB",
+      "equal": true
+    },
+    {
+      "path": "/provenance/TIMEUNIT",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "d",
+      "reproduction": "d",
+      "equal": true
+    },
+    {
+      "path": "/script_sha256",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "f3f55c0d74733f8aa4ee6264b99c29c547990d885d5cfdd2c29c43c47baa1613",
+      "reproduction": "f3f55c0d74733f8aa4ee6264b99c29c547990d885d5cfdd2c29c43c47baa1613",
+      "equal": true
+    },
+    {
+      "path": "/sector",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 109,
+      "reproduction": 109,
+      "equal": true,
+      "difference": 0
+    },
+    {
+      "path": "/sigma_ppm",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 63.823163186790886,
+      "reproduction": 63.82316318679542,
+      "equal": false,
+      "difference": 4.533262654149439e-12
+    },
+    {
+      "path": "/software/astropy",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "8.0.2",
+      "reproduction": "8.0.2",
+      "equal": true
+    },
+    {
+      "path": "/software/numpy",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "2.5.4",
+      "reproduction": "2.5.4",
+      "equal": true
+    },
+    {
+      "path": "/software/python",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "3.12.15",
+      "reproduction": "3.12.15",
+      "equal": true
+    },
+    {
+      "path": "/software/scipy",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "1.18.1",
+      "reproduction": "1.18.1",
+      "equal": true
+    },
+    {
+      "path": "/software/wotan",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "2.0",
+      "reproduction": "2.0",
+      "equal": true
+    },
+    {
+      "path": "/spoc_pipeline_field",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "0311",
+      "reproduction": "0311",
+      "equal": true
+    },
+    {
+      "path": "/toi_mask_removed",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 451,
+      "reproduction": 451,
+      "equal": true,
+      "difference": 0
+    },
+    {
+      "path": "/top3/0/depth_ppm",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 362.59970932482844,
+      "reproduction": 362.5997093248268,
+      "equal": false,
+      "difference": -1.6484591469634324e-12
+    },
+    {
+      "path": "/top3/0/duration_h",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 1.0,
+      "reproduction": 1.0,
+      "equal": true,
+      "difference": 0.0
+    },
+    {
+      "path": "/top3/0/n_transits",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 16,
+      "reproduction": 16,
+      "equal": true,
+      "difference": 0
+    },
+    {
+      "path": "/top3/0/period",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 0.9902509263381545,
+      "reproduction": 0.9902509263381545,
+      "equal": true,
+      "difference": 0.0
+    },
+    {
+      "path": "/top3/0/sde",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 5.793283265604951,
+      "reproduction": 5.793283265605756,
+      "equal": false,
+      "difference": 8.046896482483135e-13
+    },
+    {
+      "path": "/top3/0/t0",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 4319.4492736727425,
+      "reproduction": 4319.4492736727425,
+      "equal": true,
+      "difference": 0.0
+    },
+    {
+      "path": "/top3/1/depth_ppm",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 266.0927933803799,
+      "reproduction": 266.0927933803837,
+      "equal": false,
+      "difference": 3.808509063674137e-12
+    },
+    {
+      "path": "/top3/1/duration_h",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 1.0,
+      "reproduction": 1.0,
+      "equal": true,
+      "difference": 0.0
+    },
+    {
+      "path": "/top3/1/n_transits",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 28,
+      "reproduction": 28,
+      "equal": true,
+      "difference": 0
+    },
+    {
+      "path": "/top3/1/period",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 0.5753627340939813,
+      "reproduction": 0.5753627340939813,
+      "equal": true,
+      "difference": 0.0
+    },
+    {
+      "path": "/top3/1/sde",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 4.756853248206576,
+      "reproduction": 4.75685324820732,
+      "equal": false,
+      "difference": 7.442935157087049e-13
+    },
+    {
+      "path": "/top3/1/t0",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 4319.378440339409,
+      "reproduction": 4319.378440339409,
+      "equal": true,
+      "difference": 0.0
+    },
+    {
+      "path": "/top3/2/depth_ppm",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 682.984873348377,
+      "reproduction": 682.9848733483773,
+      "equal": false,
+      "difference": 2.2737367544323206e-13
+    },
+    {
+      "path": "/top3/2/duration_h",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 1.5,
+      "reproduction": 1.5,
+      "equal": true,
+      "difference": 0.0
+    },
+    {
+      "path": "/top3/2/n_transits",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 4,
+      "reproduction": 4,
+      "equal": true,
+      "difference": 0
+    },
+    {
+      "path": "/top3/2/period",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 4.287983594864557,
+      "reproduction": 4.287983594864557,
+      "equal": true,
+      "difference": 0.0
+    },
+    {
+      "path": "/top3/2/sde",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 4.724095574611133,
+      "reproduction": 4.724095574611664,
+      "equal": false,
+      "difference": 5.311306949806749e-13
+    },
+    {
+      "path": "/top3/2/t0",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 4319.801357006076,
+      "reproduction": 4319.801357006076,
+      "equal": true,
+      "difference": 0.0
+    },
+    {
+      "path": "/version",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": "1.3",
+      "reproduction": "1.3",
+      "equal": true
+    }
+  ],
+  "differing_leaves": [
+    {
+      "path": "/sigma_ppm",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 63.823163186790886,
+      "reproduction": 63.82316318679542,
+      "equal": false,
+      "difference": 4.533262654149439e-12
+    },
+    {
+      "path": "/top3/0/depth_ppm",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 362.59970932482844,
+      "reproduction": 362.5997093248268,
+      "equal": false,
+      "difference": -1.6484591469634324e-12
+    },
+    {
+      "path": "/top3/0/sde",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 5.793283265604951,
+      "reproduction": 5.793283265605756,
+      "equal": false,
+      "difference": 8.046896482483135e-13
+    },
+    {
+      "path": "/top3/1/depth_ppm",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 266.0927933803799,
+      "reproduction": 266.0927933803837,
+      "equal": false,
+      "difference": 3.808509063674137e-12
+    },
+    {
+      "path": "/top3/1/sde",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 4.756853248206576,
+      "reproduction": 4.75685324820732,
+      "equal": false,
+      "difference": 7.442935157087049e-13
+    },
+    {
+      "path": "/top3/2/depth_ppm",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 682.984873348377,
+      "reproduction": 682.9848733483773,
+      "equal": false,
+      "difference": 2.2737367544323206e-13
+    },
+    {
+      "path": "/top3/2/sde",
+      "record_present": true,
+      "reproduction_present": true,
+      "record": 4.724095574611133,
+      "reproduction": 4.724095574611664,
+      "equal": false,
+      "difference": 5.311306949806749e-13
+    }
+  ],
+  "byte_identical": false,
+  "record_sha256": "2f44635d8fa6c51a7e54f88792f6231f08052cbb9112b13dc5888b3738e618f3",
+  "reproduction_sha256": "638d326dfed88a8eccc42a9191c89ad544001d06a1a2cb0dfabc46c1e664b18e"
+}

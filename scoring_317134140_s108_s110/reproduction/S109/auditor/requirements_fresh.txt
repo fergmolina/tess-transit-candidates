@@ -1,0 +1,11 @@
+astropy==8.0.2
+astropy-iers-data==0.2026.10.12.1.3.27
+llvmlite==0.50.0
+numba==0.68.0
+numpy==2.5.4
+packaging==26.3
+pip==26.2.2
+pyerfa==2.0.1.5
+PyYAML==6.0.3
+scipy==1.18.1
+wotan==2.0

@@ -1,0 +1,16 @@
+Check the exact assembled bytes of release v1.22 before publication (workspace ~/Desktop/NASA; assembled locally in public_release/, uncommitted, on top of tag v1.21 = efc6b628). Write your report to results/RECHECK_v1_22.md with a one-line verdict: "publish these bytes as v1.22" or "fix first", assuming publication on 2026-11-23 UTC.
+
+Plan: logs/DECISIONS.md item 260. Assembler: scripts/assemble_v1_22.py (SHA-256 3a66bec0...). Manifest: public_release/MANIFEST_v1.22.md (96439826...), 53 files. Release notes: zenodo_upload/RELEASE_NOTES_v1.22.md (efcc113b...).
+
+Check:
+1. Manifest: all 53 hashes; the changed and new sets against `git status`; nothing deleted; no FITS.
+2. Preservation: the v1.21 text is a byte prefix of every appended file (RESULT_S108.md, scoring README, exploratory README, monitoring README, public DECISIONS.md) and the root README differs only by the inserted block; no lock, config, scorer, validator, prediction CSV or result_S108.json changed.
+3. Your own words: is your short account quoted verbatim and in context (RESULT_S108.md note, reproduction README, root README block, release notes)? Is anything said about your reproduction that you did not find? "Byte-identical" must refer only to the same-operator run.
+4. Your records: reproduction/S108/auditor/ are public copies with your temporary path redacted in 8 files (16 occurrences) and no lc/ file; is PUBLIC_COPY_NOTE.md accurate, and is anything else changed against your originals?
+5. Every published statement of "one run", "one acquisition" or "no reproduction made or decided": does each now have a dated note, and are the totals right (three scorer executions, a second download)?
+6. Sector 107 forecast: monitoring/s107_drn145/ and the monitoring README. Were your three wording corrections made as you asked? Is the "as checked by auditor" copy the bytes you checked?
+7. ACKNOWLEDGEMENTS.md: is the row about you accurate (vendor, agent, model IDs)? The author chose a short form; say only if something is wrong.
+8. Public log items 237-260: private paths, addresses or names; anything that should not be public. Items 241-246 quote the DDT office's reply to the author; the signer is not named. Say whether you see a problem.
+9. Numbers in the new text against the saved files (comparison files, forecast CSV, selection records and their intervals, the QLP status record).
+
+Rules: do not run the assembler or the scorer; do not download anything; do not open any FITS. Do not access Sector 109 or 110 data of TIC 317134140, Sector 107 data of TIC 24526743 or 160330868, or test-sector data of any other frozen star. Do not commit, push or publish. State what you did not check.

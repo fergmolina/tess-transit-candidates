@@ -301,6 +301,33 @@ and `tables/NOTICE_PRIOR_REPORTS_2026-10-21.md`.
 - **Unchanged:** every lock, config, scorer, validator, prediction file and the result of record. Sectors 109 and 110 are not scored yet.
 
 
+**Second test result: TIC 317134140, Sector 109, PARTIAL (2026-12-07 (v1.23)).**
+- **Outcome:** PARTIAL under the scoring locked in v1.18, as in Sector 108. The stacked depth at the frozen times is
+  207 +- 64 ppm, compatible with the frozen 185 +- 40 ppm (25 of 47 predicted events eligible). A blind BLS of the sector
+  does not put 0.5719 d in its top three peaks (0.9903, 0.5754, 4.2880 d). The second peak is 0.61 % from the frozen period,
+  outside the locked 0.1 % tolerance, so it does not count.
+- **What it means:** only PASS meets both frozen clauses, so this is not a confirmation. Sectors 108 and 109 are two separate
+  results with the same outcome; they are not pooled, the lock has no combined rule, and no joint probability is drawn. Both use
+  the same locked measurement and share its systematics. The error figure is nominal, not a significance claim. In the
+  training-sector calibration, PARTIAL occurred in 55 %, 58 % and 35 % of trials with injected 130, 185 and 240 ppm signals and in
+  2 % of noise-only trials; these are descriptive frequencies in selected training noise realizations, not a false-alarm
+  probability or calibrated odds, and no likelihood ratio is drawn from them.
+- **How it was run (author-reported):** first `SELECTED` record at 2026-12-04 21:44:53 UTC, then one download of exactly that file
+  and one run of the locked scorer, bound by the validator, with the run plan recorded before the download. The retained records
+  are consistent with that account; they do not exclude unrecorded activity.
+- **Departure:** One weekly check was late: the Sector 109 checks at 2026-11-23 13:41:56 and 2026-11-30 13:57:08 UTC are 7 days 0 h 15 min 12 s apart, 15 min 12 s over the locked limit. Both say `NONE`; that does not establish continuous unavailability or exclude a delivery that appeared and was replaced in between.
+  It is the second late interval under this lock.
+- **Qualification:** The shell wrapper of the run stopped on non-zero return codes of the acquisition and the scorer, but did not test the scorer's output label before validating, and the scorer exits with code 0 also for `INVALID_INPUT` and `REFUSED`. The stop rule stated in the plan was therefore not fully enforced. It did not matter in this run (output `PARTIAL`, validator `BOUND`, every return code 0).
+- **Re-execution by the auditor (a different operator on the same host, fresh environment, its own download).** In the auditor's words: "On 2026-12-04, the Codex auditor independently downloaded the same Sector 109 light curve and verified its original SHA-256. One execution of the unchanged locked scorer in a fresh environment matching the recorded software versions, including Numba 0.68.0, returned PARTIAL; the binding validator returned BOUND. Exact equality was not achieved: seven floating-point leaves differed by at most 4.54 × 10⁻¹² in their respective units, while all counts, peak periods, clauses, the stacked depth and the outcome agreed exactly. The original result remains the outcome of record. This is a same-host computational reproduction, not another observational test or an independent implementation." The seven differing values are the random-phase sigma and the depth and SDE of the three BLS peaks, as for Sector 108. The declared exact comparison does not pass, and the cause is not established: for Sector 108 a different Numba version was named as a possible lead, but here the Numba versions matched and differences of the same kind remain.
+  `scoring_317134140_s108_s110/reproduction/S109/`.
+- **Where:** `scoring_317134140_s108_s110/results/S109/RESULT_S109.md`.
+- **Unchanged:** every lock, config, scorer, validator and prediction file, and the Sector 108 result. The sentences above that say
+  "Sectors 109 and 110 are not scored yet" described the record at their dates. Sector 110 is not scored yet; it remains a separate
+  prospective test, and its outcome may also be inconclusive and does not by itself identify the host or validate a planet.
+- **Also:** the 2-minute target list of Sector 112 includes TIC 80387959 (an early observation, not the designation), and the
+  mission's orbit table now gives the end of Sector 112 (`monitoring/README.md`).
+
+
 Each `PREREGISTRATION.md` records the ephemeris, the freeze time (UTC) and the SHA-256 of its CSV of predicted transit times.
 Each version's public timestamp is its first public commit or archive. Frozen CSV bytes are preserved. Registration annotations are dated; numerical refinements receive new versions. *(Historical note: one generator-description sentence in `preregistration/TIC89247735/PREREGISTRATION_v3.md` was replaced on 2026-10-18; the numerical freeze did not change.)*
 

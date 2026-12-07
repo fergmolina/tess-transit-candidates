@@ -1,0 +1,29 @@
+{
+  "label": "download2",
+  "attempt": 2,
+  "start_utc": "2026-12-04T22:16:37.229483+00:00",
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3ATESS%2Fproduct%2Ftess2026277215959-s0109-0000000317134140-0311-s_lc.fits",
+  "destination": "/Users/fernando/Desktop/NASA/results/reproduction_317134140_S109_auditor/lc_attempt2/tess2026277215959-s0109-0000000317134140-0311-s_lc.fits",
+  "status": "success",
+  "http_status": 200,
+  "final_url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0109/0000/0003/1713/4140/tess2026277215959-s0109-0000000317134140-0311-s_lc.fits",
+  "headers": {
+    "x-amz-request-id": "NCS8475Q46A1XD90",
+    "x-amz-id-2": "CNAc5LjPjvQ1A3M4gjXXbAcvQHQtCu7o8WcP63gKU5C7TL3SZwFiK17NuJY6aTvuIokOLvYijUWUgO3IcEKP5Zy6XADlgAlr",
+    "Content-Length": "1955520",
+    "Accept-Ranges": "bytes",
+    "Date": "Fri, 04 Dec 2026 22:16:37 GMT",
+    "Server": "AmazonS3",
+    "Last-Modified": "Thu, 03 Dec 2026 21:48:07 GMT",
+    "ETag": "\"40c1ed1bb3938ee08aa177ce98b27a38\"",
+    "x-amz-version-id": "PghtiHdlEpd_1MvT5KRXoYkAvHFdlOzo",
+    "Content-Type": "application/fits",
+    "x-amz-server-side-encryption": "AES256",
+    "Connection": "close"
+  },
+  "bytes": 1955520,
+  "sha256": "ff23e2451a07453880be2c632a1126d64a8d43bfb832d48bb0ba9557afd98aa1",
+  "hash_matches_record": true,
+  "size_matches_record": true,
+  "end_utc": "2026-12-04T22:16:38.233163+00:00"
+}

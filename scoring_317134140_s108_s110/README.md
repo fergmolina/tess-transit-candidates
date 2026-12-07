@@ -85,3 +85,16 @@ Three executions of the locked scorer on this light curve now exist: the run of 
 `BOUND` but is not byte-identical: seven floating-point values differ by at most 8.8 × 10⁻¹² in their units, while the published
 precision and the outcome agree. Records: `reproduction/S108/` (start with its README). Not a new test result; PARTIAL is unchanged.
 Sector 109 checks continue (last `NONE` at 2026-11-23 13:41:56 UTC); Sector 110 checks start at 2026-11-26 04:15 UTC.
+
+**Sector 109, 2026-12-07 (v1.23).** Sector 109 outcome: **PARTIAL**. Clause A `A_CONSISTENT` (depth 207.1 ppm, random-phase sigma 63.8 ppm, 25 of 47 predicted events eligible); clause B `B_NOT_TOP3` (top three blind BLS peaks 0.99025, 0.57536 and 4.28798 d; none within 0.1 % of 0.5718634 d). Only PASS meets both frozen clauses; PARTIAL is not a confirmation.
+- Record: `results/S109/RESULT_S109.md`, with the bound result, the acquisition record, the scoring log and the checks made before
+  the download. The selection records are in `../monitoring/selection_records_317134140/S109/`.
+- File of record: `tess2026277215959-s0109-0000000317134140-0311-s_lc.fits` (SHA-256 `ff23e2451a07453880be2c632a1126d64a8d43bfb832d48bb0ba9557afd98aa1`), first recorded as `SELECTED` at
+  2026-12-04 21:44:53 UTC, before the cutoff. One acquisition and one scoring run by the author's side (author-reported; the
+  retained records are consistent with that account).
+- Departure: One weekly check was late: the Sector 109 checks at 2026-11-23 13:41:56 and 2026-11-30 13:57:08 UTC are 7 days 0 h 15 min 12 s apart, 15 min 12 s over the locked limit. Both say `NONE`; that does not establish continuous unavailability or exclude a delivery that appeared and was replaced in between. This is the second late interval under this lock.
+- Qualification: The shell wrapper of the run stopped on non-zero return codes of the acquisition and the scorer, but did not test the scorer's output label before validating, and the scorer exits with code 0 also for `INVALID_INPUT` and `REFUSED`. The stop rule stated in the plan was therefore not fully enforced. It did not matter in this run (output `PARTIAL`, validator `BOUND`, every return code 0).
+- Re-execution: the auditor repeated the computation from its own download: PARTIAL and `BOUND`, not byte-identical (seven
+  floating-point values differ by at most 4.54 × 10⁻¹²). `reproduction/S109/`.
+- Sectors 108 and 109 are two separate results with the same outcome. They are not pooled, and the lock has no combined rule.
+- Sector 110 is not scored yet. Its checks started on 2026-11-30 (last `NONE` at 2026-12-07 14:55:08 UTC).

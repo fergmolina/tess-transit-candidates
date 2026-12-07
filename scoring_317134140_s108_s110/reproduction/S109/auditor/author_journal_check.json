@@ -1,0 +1,195 @@
+{
+  "checked_utc": "2026-12-04T22:21:55.455853+00:00",
+  "source": "Locally retained author execution journal for workspace NASA; selected entries only, no other-target photometry examined",
+  "source_basename": "[author session journal file name redacted]",
+  "events": [
+    {
+      "source_line": 11662,
+      "timestamp": "2026-11-30T13:56:34.945Z",
+      "kind": "tool_use",
+      "operation": "failed selector batch: directory outputs for S109 and S110",
+      "event_sha256": "c63eb55f9449046ade9703f5dd2bea4256bb165a056a4c3bd7dac9426ae1af25"
+    },
+    {
+      "source_line": 11663,
+      "timestamp": "2026-11-30T13:56:37.114Z",
+      "kind": "tool_result",
+      "operation": "failed selector batch: directory outputs for S109 and S110",
+      "event_sha256": "14d8a993fb4542f9cb73c26a74d175080333e760c0c397ac3feb50576ed6ae10",
+      "is_error": false,
+      "evidence_lines": [
+        "refused: results/selection_records/317134140/S109 exists",
+        "refused: results/selection_records/317134140/S110 exists"
+      ]
+    },
+    {
+      "source_line": 11680,
+      "timestamp": "2026-11-30T13:56:46.680Z",
+      "kind": "tool_use",
+      "operation": "failed selector batch: missing astroquery for S109 and S110",
+      "event_sha256": "9085b936e811eb0004ee69de0d5baa803c767f5bb2c987d8004780409565df1e"
+    },
+    {
+      "source_line": 11681,
+      "timestamp": "2026-11-30T13:56:49.028Z",
+      "kind": "tool_result",
+      "operation": "failed selector batch: missing astroquery for S109 and S110",
+      "event_sha256": "b8a0ce12c0be47ac206049fd6e1d2adf92d93ccef5648770406947c9c4a8891e",
+      "is_error": true,
+      "evidence_lines": [
+        "ModuleNotFoundError: No module named 'astroquery'",
+        "ModuleNotFoundError: No module named 'astroquery'"
+      ]
+    },
+    {
+      "source_line": 11840,
+      "timestamp": "2026-12-04T21:46:17.384Z",
+      "kind": "tool_use",
+      "operation": "pre/selection validators bound; first test invocation missing arguments",
+      "event_sha256": "4c4b8612318e19d7d3d832db63ba715e6a66edc3396c40d9211e80eb966c5d0e"
+    },
+    {
+      "source_line": 11841,
+      "timestamp": "2026-12-04T21:46:20.568Z",
+      "kind": "tool_result",
+      "operation": "pre/selection validators bound; first test invocation missing arguments",
+      "event_sha256": "c12dc74faccd691be485a61065ccda8b314af5f26f15fceefdd8be3507928773",
+      "is_error": false,
+      "evidence_lines": [
+        "BOUND: stage pre, 317134140_spoc_S109.json (lock 58df364513d9d2bd)",
+        "BOUND: stage selection, 317134140_spoc_S109.json (lock 58df364513d9d2bd)",
+        "IndexError: list index out of range"
+      ]
+    },
+    {
+      "source_line": 11844,
+      "timestamp": "2026-12-04T21:46:28.443Z",
+      "kind": "tool_use",
+      "operation": "second test invocation refused existing directory",
+      "event_sha256": "2672e2351532140e6eeecaaadf0fa3356373a86056aefd8310ec9662602be4d1"
+    },
+    {
+      "source_line": 11845,
+      "timestamp": "2026-12-04T21:46:31.954Z",
+      "kind": "tool_result",
+      "operation": "second test invocation refused existing directory",
+      "event_sha256": "96d559335c98f1e79ed06a6735e041f1077e5ac99050db28720c63c0cd091d23",
+      "is_error": false,
+      "evidence_lines": [
+        "refused: [author temporary path redacted] exists (fresh directory required)"
+      ]
+    },
+    {
+      "source_line": 11850,
+      "timestamp": "2026-12-04T21:46:38.384Z",
+      "kind": "tool_use",
+      "operation": "third test invocation completed 196/196",
+      "event_sha256": "e63fc59fd487308b94cc835c709fc8f2af096fbca117c11694d871bdad2ac8b9"
+    },
+    {
+      "source_line": 11851,
+      "timestamp": "2026-12-04T21:47:29.001Z",
+      "kind": "tool_result",
+      "operation": "third test invocation completed 196/196",
+      "event_sha256": "a278dfa3835d85238afafb58e28e15dc7e7e1cdd4d5189f40002399fa6500157",
+      "is_error": false,
+      "evidence_lines": [
+        "196/196 passed"
+      ]
+    },
+    {
+      "source_line": 11863,
+      "timestamp": "2026-12-04T21:47:35.098Z",
+      "kind": "tool_use",
+      "operation": "four training-sector rechecks and byte comparisons",
+      "event_sha256": "417918bb141ac5ee6399ab9233bbba940e275462f753b02fd5aa1e707bedc642"
+    },
+    {
+      "source_line": 11864,
+      "timestamp": "2026-12-04T21:47:52.524Z",
+      "kind": "tool_result",
+      "operation": "four training-sector rechecks and byte comparisons",
+      "event_sha256": "70c3bcab02bd6c5cdb2cf00803d3d234530fa119ec671d01f3bdca082275b26a",
+      "is_error": false,
+      "evidence_lines": [
+        "S6 byte-identical",
+        "S87 byte-identical",
+        "S98 byte-identical",
+        "S107 byte-identical"
+      ]
+    },
+    {
+      "source_line": 11870,
+      "timestamp": "2026-12-04T21:48:04.934Z",
+      "kind": "tool_use",
+      "operation": "append run plan item 267; help command only",
+      "event_sha256": "4c57625612da30aa0f5020aab1ccc616978ecb4dc008d49d491f53395fa38496"
+    },
+    {
+      "source_line": 11871,
+      "timestamp": "2026-12-04T21:48:06.040Z",
+      "kind": "tool_result",
+      "operation": "append run plan item 267; help command only",
+      "event_sha256": "3555ec615ca44753a6162e5c6cb8f53dc859947765da34127efee2e4abc60b42",
+      "is_error": false,
+      "evidence_lines": []
+    },
+    {
+      "source_line": 11874,
+      "timestamp": "2026-12-04T21:48:14.885Z",
+      "kind": "tool_use",
+      "operation": "one acquire, one scorer invocation, one result validator",
+      "event_sha256": "4247ead2d0a57c86cc284eada9b28a436fed7179707172063228c8db830d3ac8",
+      "executed_step_lines": [
+        "{ echo \"acquire start $(date -u +%Y-%m-%dT%H:%M:%SZ)\"; $PY scripts/spoc_selection.py acquire --selection $SEL --out-dir $D/lc --record $D/acquisition_S109.json; rc=$?; echo \"acquire rc $rc\"; } >> $LOG 2>&1",
+        "{ ls -l $D/lc; shasum -a 256 $F $D/acquisition_S109.json; cat $D/acquisition_S109.json; echo; echo \"score start $(date -u +%Y-%m-%dT%H:%M:%SZ)\"; $PY -I scripts/prereg_spoc_317134140.py --config $C --lc $F --out $D/result_S109.json; rc=$?; echo \"score rc $rc\"; } >> $LOG 2>&1",
+        "{ echo \"bind start $(date -u +%Y-%m-%dT%H:%M:%SZ)\"; $PY scripts/validate_nonclock_inputs.py --lock $L --stage result --config $C --selection $SEL --acquisition $D/acquisition_S109.json --lc $F --result $D/result_S109.json; rc=$?; echo \"bind rc $rc\"; shasum -a 256 $D/result_S109.json; } >> $LOG 2>&1"
+      ],
+      "failure_guard_note": "Wrapper branches on nonzero process exit status. Scorer INVALID_INPUT/REFUSED outcomes can exit zero; actual observed run was PARTIAL."
+    },
+    {
+      "source_line": 11875,
+      "timestamp": "2026-12-04T21:48:23.075Z",
+      "kind": "tool_result",
+      "operation": "one acquire, one scorer invocation, one result validator",
+      "event_sha256": "1999387c8bc2c7f86bd6667abb616affcf17e6095347d29c8a10eb5b3971b933",
+      "is_error": false,
+      "evidence_lines": [
+        "acquire start 2026-12-04T21:48:19Z",
+        "acquire rc 0",
+        "score start 2026-12-04T21:48:21Z",
+        "score rc 0",
+        "bind start 2026-12-04T21:48:23Z",
+        "BOUND: stage result, 317134140_spoc_S109.json (lock 58df364513d9d2bd)",
+        "bind rc 0"
+      ]
+    }
+  ],
+  "training_JSON_comparisons": [
+    {
+      "sector": 6,
+      "scratch_output_exists": true,
+      "byte_identical": true,
+      "sha256": "80ed06de6545a3f2f6608def6448e560cede80c6b318ad352137f807d39604ea"
+    },
+    {
+      "sector": 87,
+      "scratch_output_exists": true,
+      "byte_identical": true,
+      "sha256": "ee4a71a7119a85e4eb1afb6e212421bda82e8fb0dbc8cc9f799adaae6436366d"
+    },
+    {
+      "sector": 98,
+      "scratch_output_exists": true,
+      "byte_identical": true,
+      "sha256": "2bdc368357e67a7f55ed27196f755454d230ad2ae61fb82a69bb6b07782548f0"
+    },
+    {
+      "sector": 107,
+      "scratch_output_exists": true,
+      "byte_identical": true,
+      "sha256": "741e71d1a4e602dc0d2fc2887175bea1421cb06dd82579a8288f734aa2ef7126"
+    }
+  ],
+  "limits": "A local journal is not an independent public timestamp or a proof that no omitted/unrecorded operation exists."
+}

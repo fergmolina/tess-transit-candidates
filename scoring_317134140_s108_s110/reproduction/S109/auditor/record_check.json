@@ -1,0 +1,350 @@
+{
+  "checked_utc": "2026-12-04T22:20:58.958397+00:00",
+  "selection_records": [
+    {
+      "file": "results/selection_records/317134140/S109/sel_20261101T223201Z.json",
+      "sha256": "0a665c0d842e40589bf7e95fa3041732d4f82119ac07e199b105e73a0c5dd81b",
+      "hash_recorded_in_items_264_268": null,
+      "sector": 109,
+      "query_utc": "2026-11-01T22:32:02.582335Z",
+      "status": "NONE",
+      "response_digest_matches": true,
+      "derived_summary_matches": true,
+      "observations": 0,
+      "products": 0,
+      "candidates": 0,
+      "interval_since_previous_or_sector_end_seconds": 99422.582335,
+      "interval": "1 day, 3:37:02.582335",
+      "late_relative_to_week": false,
+      "before_cutoff": true
+    },
+    {
+      "file": "results/selection_records/317134140/S109/sel_20261108T031352Z.json",
+      "sha256": "bae8e54b2a39b9dddedf47c7379c8b6f2b8848f3a17bb9f0472f99961f8cec38",
+      "hash_recorded_in_items_264_268": null,
+      "sector": 109,
+      "query_utc": "2026-11-08T03:13:54.128519Z",
+      "status": "NONE",
+      "response_digest_matches": true,
+      "derived_summary_matches": true,
+      "observations": 0,
+      "products": 0,
+      "candidates": 0,
+      "interval_since_previous_or_sector_end_seconds": 535311.546184,
+      "interval": "6 days, 4:41:51.546184",
+      "late_relative_to_week": false,
+      "before_cutoff": true
+    },
+    {
+      "file": "results/selection_records/317134140/S109/sel_20261110T040457Z.json",
+      "sha256": "4874b5847cbdc4de62fc9a222e835d6b5a4fc0557141b3d32b7758f8b5283271",
+      "hash_recorded_in_items_264_268": null,
+      "sector": 109,
+      "query_utc": "2026-11-10T04:04:58.755591Z",
+      "status": "NONE",
+      "response_digest_matches": true,
+      "derived_summary_matches": true,
+      "observations": 0,
+      "products": 0,
+      "candidates": 0,
+      "interval_since_previous_or_sector_end_seconds": 175864.627072,
+      "interval": "2 days, 0:51:04.627072",
+      "late_relative_to_week": false,
+      "before_cutoff": true
+    },
+    {
+      "file": "results/selection_records/317134140/S109/sel_20261112T045349Z.json",
+      "sha256": "b0a43ac14b1cc4fb4a76bb1cd98c58193771275e46e868d3deb43c26ec9e4837",
+      "hash_recorded_in_items_264_268": null,
+      "sector": 109,
+      "query_utc": "2026-11-12T04:53:50.915949Z",
+      "status": "NONE",
+      "response_digest_matches": true,
+      "derived_summary_matches": true,
+      "observations": 0,
+      "products": 0,
+      "candidates": 0,
+      "interval_since_previous_or_sector_end_seconds": 175732.160358,
+      "interval": "2 days, 0:48:52.160358",
+      "late_relative_to_week": false,
+      "before_cutoff": true
+    },
+    {
+      "file": "results/selection_records/317134140/S109/sel_20261113T195427Z.json",
+      "sha256": "7b86c6ab588011032a4c8ececab016371987f4b81ff87a05ad5691b295c26053",
+      "hash_recorded_in_items_264_268": null,
+      "sector": 109,
+      "query_utc": "2026-11-13T19:54:46.175457Z",
+      "status": "NONE",
+      "response_digest_matches": true,
+      "derived_summary_matches": true,
+      "observations": 0,
+      "products": 0,
+      "candidates": 0,
+      "interval_since_previous_or_sector_end_seconds": 140455.259508,
+      "interval": "1 day, 15:00:55.259508",
+      "late_relative_to_week": false,
+      "before_cutoff": true
+    },
+    {
+      "file": "results/selection_records/317134140/S109/sel_20261114T150448Z.json",
+      "sha256": "e664775728a30716352053aafe383adcae35db8e6644023272cb890628303d33",
+      "hash_recorded_in_items_264_268": null,
+      "sector": 109,
+      "query_utc": "2026-11-14T15:04:48.752292Z",
+      "status": "NONE",
+      "response_digest_matches": true,
+      "derived_summary_matches": true,
+      "observations": 0,
+      "products": 0,
+      "candidates": 0,
+      "interval_since_previous_or_sector_end_seconds": 69002.576835,
+      "interval": "19:10:02.576835",
+      "late_relative_to_week": false,
+      "before_cutoff": true
+    },
+    {
+      "file": "results/selection_records/317134140/S109/sel_20261119T151140Z.json",
+      "sha256": "32fb9a73516d1973352716af7137fbcf0b4f481bb44930a23dd9b2f7a57b4b7d",
+      "hash_recorded_in_items_264_268": null,
+      "sector": 109,
+      "query_utc": "2026-11-19T15:11:40.436476Z",
+      "status": "NONE",
+      "response_digest_matches": true,
+      "derived_summary_matches": true,
+      "observations": 0,
+      "products": 0,
+      "candidates": 0,
+      "interval_since_previous_or_sector_end_seconds": 432411.684184,
+      "interval": "5 days, 0:06:51.684184",
+      "late_relative_to_week": false,
+      "before_cutoff": true
+    },
+    {
+      "file": "results/selection_records/317134140/S109/sel_20261123T134156Z.json",
+      "sha256": "2a6c80a857532f403320057c3796181d28a271a64446f3ad476e352e9350be11",
+      "hash_recorded_in_items_264_268": null,
+      "sector": 109,
+      "query_utc": "2026-11-23T13:41:56.488457Z",
+      "status": "NONE",
+      "response_digest_matches": true,
+      "derived_summary_matches": true,
+      "observations": 0,
+      "products": 0,
+      "candidates": 0,
+      "interval_since_previous_or_sector_end_seconds": 340216.051981,
+      "interval": "3 days, 22:30:16.051981",
+      "late_relative_to_week": false,
+      "before_cutoff": true
+    },
+    {
+      "file": "results/selection_records/317134140/S109/sel_20261130T135708Z.json",
+      "sha256": "28f862e66cc05a5b93e252b3935fca250fa9f3f21eeeae85dd0bfeb932afebe6",
+      "hash_recorded_in_items_264_268": true,
+      "sector": 109,
+      "query_utc": "2026-11-30T13:57:08.609754Z",
+      "status": "NONE",
+      "response_digest_matches": true,
+      "derived_summary_matches": true,
+      "observations": 0,
+      "products": 0,
+      "candidates": 0,
+      "interval_since_previous_or_sector_end_seconds": 605712.121297,
+      "interval": "7 days, 0:15:12.121297",
+      "late_relative_to_week": true,
+      "before_cutoff": true
+    },
+    {
+      "file": "results/selection_records/317134140/S109/sel_20261130T143132Z.json",
+      "sha256": "f39c2b86d16ef023a06beb6b95c22128553d670f94bf5b6f716ce6169d555c45",
+      "hash_recorded_in_items_264_268": true,
+      "sector": 109,
+      "query_utc": "2026-11-30T14:31:33.111042Z",
+      "status": "NONE",
+      "response_digest_matches": true,
+      "derived_summary_matches": true,
+      "observations": 0,
+      "products": 0,
+      "candidates": 0,
+      "interval_since_previous_or_sector_end_seconds": 2064.501288,
+      "interval": "0:34:24.501288",
+      "late_relative_to_week": false,
+      "before_cutoff": true
+    },
+    {
+      "file": "results/selection_records/317134140/S109/sel_20261204T214453Z.json",
+      "sha256": "1904554ecaa7498251131d4f78582a27fd12daa6e442758132a5edde60bbac99",
+      "hash_recorded_in_items_264_268": true,
+      "sector": 109,
+      "query_utc": "2026-12-04T21:44:53.683736Z",
+      "status": "SELECTED",
+      "response_digest_matches": true,
+      "derived_summary_matches": true,
+      "observations": 1,
+      "products": 2,
+      "candidates": 1,
+      "interval_since_previous_or_sector_end_seconds": 371600.572694,
+      "interval": "4 days, 7:13:20.572694",
+      "late_relative_to_week": false,
+      "before_cutoff": true
+    },
+    {
+      "file": "results/selection_records/317134140/S110/sel_20261130T135709Z.json",
+      "sha256": "5a3b64461da4737792629ba800da35538ac4bb95e7236abce3fa097b248dbf07",
+      "hash_recorded_in_items_264_268": true,
+      "sector": 110,
+      "query_utc": "2026-11-30T13:57:10.020612Z",
+      "status": "NONE",
+      "response_digest_matches": true,
+      "derived_summary_matches": true,
+      "observations": 0,
+      "products": 0,
+      "candidates": 0,
+      "interval_since_previous_or_sector_end_seconds": 380530.020612,
+      "interval": "4 days, 9:42:10.020612",
+      "late_relative_to_week": false,
+      "before_cutoff": true
+    },
+    {
+      "file": "results/selection_records/317134140/S110/sel_20261130T143137Z.json",
+      "sha256": "5485e6607ce36725e8b2dfd0e2aff13427395296cbc6209a5c3517dc5cb2d4f6",
+      "hash_recorded_in_items_264_268": true,
+      "sector": 110,
+      "query_utc": "2026-11-30T14:31:37.303285Z",
+      "status": "NONE",
+      "response_digest_matches": true,
+      "derived_summary_matches": true,
+      "observations": 0,
+      "products": 0,
+      "candidates": 0,
+      "interval_since_previous_or_sector_end_seconds": 2067.282673,
+      "interval": "0:34:27.282673",
+      "late_relative_to_week": false,
+      "before_cutoff": true
+    },
+    {
+      "file": "results/selection_records/317134140/S110/sel_20261204T214505Z.json",
+      "sha256": "93c6faf14c3147a16195c29351a83a488132499d1c15d0d9b98be5d4fc7f9880",
+      "hash_recorded_in_items_264_268": true,
+      "sector": 110,
+      "query_utc": "2026-12-04T21:45:05.171928Z",
+      "status": "NONE",
+      "response_digest_matches": true,
+      "derived_summary_matches": true,
+      "observations": 0,
+      "products": 0,
+      "candidates": 0,
+      "interval_since_previous_or_sector_end_seconds": 371607.868643,
+      "interval": "4 days, 7:13:27.868643",
+      "late_relative_to_week": false,
+      "before_cutoff": true
+    }
+  ],
+  "selection_count": 14,
+  "late_intervals": [
+    {
+      "file": "results/selection_records/317134140/S109/sel_20261130T135708Z.json",
+      "sha256": "28f862e66cc05a5b93e252b3935fca250fa9f3f21eeeae85dd0bfeb932afebe6",
+      "hash_recorded_in_items_264_268": true,
+      "sector": 109,
+      "query_utc": "2026-11-30T13:57:08.609754Z",
+      "status": "NONE",
+      "response_digest_matches": true,
+      "derived_summary_matches": true,
+      "observations": 0,
+      "products": 0,
+      "candidates": 0,
+      "interval_since_previous_or_sector_end_seconds": 605712.121297,
+      "interval": "7 days, 0:15:12.121297",
+      "late_relative_to_week": true,
+      "before_cutoff": true
+    }
+  ],
+  "item268_arithmetic": {
+    "depth_sigma_ratio": 3.2444782766680778,
+    "nominal_interval": [
+      81.97946666167466,
+      332.1662663538949
+    ],
+    "peak_offsets_percent": [
+      73.16214437541456,
+      0.6119178275758363,
+      649.8265485891486
+    ],
+    "nearest_offset_percent": 0.6119178275758363,
+    "peak_periods": [
+      0.9902509263381545,
+      0.5753627340939813,
+      4.287983594864557
+    ],
+    "sde": [
+      5.793283265604951,
+      4.756853248206576,
+      4.724095574611133
+    ]
+  },
+  "precheck": {
+    "sha256": "1e4e9e28530cd8ff95d28e6947133b98d7740b7f25270063f46b15bf3bd8f1b8",
+    "PASS_line_count": 196,
+    "FAIL_line_count": 0,
+    "last_line": "196/196 passed"
+  },
+  "original_run_log": {
+    "sha256": "4693da8d9ccb7f10e3f421660d9214741d13110d78f24be63b53cd3f42c06520",
+    "starts": [
+      [
+        "acquire",
+        "2026-12-04T21:48:19Z"
+      ],
+      [
+        "score",
+        "2026-12-04T21:48:21Z"
+      ],
+      [
+        "bind",
+        "2026-12-04T21:48:23Z"
+      ]
+    ],
+    "return_codes": [
+      [
+        "acquire",
+        "0"
+      ],
+      [
+        "score",
+        "0"
+      ],
+      [
+        "bind",
+        "0"
+      ]
+    ]
+  },
+  "readonly": {
+    "result_S109.json": "0o444",
+    "acquisition_S109.json": "0o444",
+    "tess2026277215959-s0109-0000000317134140-0311-s_lc.fits": "0o444"
+  },
+  "next_S110_deadline": "2026-12-11T21:45:05.171928+00:00",
+  "orbit_snapshot": {
+    "sha256": "d25d7a896fc63e7c82e2015ebf166aae72511e629e211ef25bb7029c6980f66d",
+    "hash_in_log": true,
+    "added": [
+      "112,236,2027-01-10 23:00:00,2027-01-17 16:35:00"
+    ],
+    "removed": [],
+    "S111_rows": [
+      "111,233,2026-11-26 09:15:00,2026-12-03 04:55:00",
+      "111,233,2026-12-03 09:55:00,2026-12-09 06:15:00",
+      "111,234,2026-12-09 11:15:00,2026-12-15 20:30:00",
+      "111,234,2026-12-16 01:30:00,2026-12-22 08:30:00"
+    ],
+    "S112_rows": [
+      "112,235,2026-12-22 13:30:00,2026-12-28 22:50:00",
+      "112,235,2026-12-29 03:50:00,2027-01-03 23:10:00",
+      "112,236,2027-01-04 04:10:00,2027-01-10 18:00:00",
+      "112,236,2027-01-10 23:00:00,2027-01-17 16:35:00"
+    ],
+    "S113_rows": []
+  }
+}

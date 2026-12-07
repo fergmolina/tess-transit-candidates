@@ -1,0 +1,12 @@
+{
+  "label": "env_create",
+  "command": [
+    "/opt/homebrew/bin/python3.12",
+    "-B",
+    "-m",
+    "venv",
+    "[auditor temporary path redacted]"
+  ],
+  "start_utc": "2026-12-04T22:16:12.641887+00:00",
+  "status": "started"
+}

@@ -2819,3 +2819,281 @@
       The author decides on this before publication.
     - The bytes are dated 2026-11-23: the auditor's check and the publication must both happen on that UTC date, or the
       release is rebuilt.
+261. 2026-11-23 13:53 UTC — v1.22 assembled locally (not committed, not pushed, not uploaded).
+    - scripts/assemble_v1_22.py (SHA-256 3a66bec0d6ddf0a59fe226a6f85afebfd1905e9506a474228b6c96e8c4c9e447). First run at 13:52 UTC
+      stopped on my own pre-check before any write (I expected 25 files in the auditor's folder; there are 23); corrected and
+      re-run once, successfully. public_release was clean before both runs.
+    - 53 files: 7 changed (CITATION.cff, DECISIONS.md, README.md and four appended READMEs/RESULT) and 46 new. Manifest
+      public_release/MANIFEST_v1.22.md, SHA-256 96439826c55acdcb971a7cc0f954f23fa7889f21769238b5bd80e5d7298e2d4d; release
+      notes zenodo_upload/RELEASE_NOTES_v1.22.md, efcc113b101803f15e999d97ea87d2e45fc4f09290f0bb9680defec0c088fa3b.
+    - Self-check: 53 of 53 manifest hashes match; the local RESULT_S108.md equals the public copy; no prediction CSV, lock,
+      config, scorer, validator or result of record changed (asserted); scan for session links, addresses, names, temporary
+      and private paths passed; the auditor's temporary path redacted in 8 files (16 occurrences); its own hash list matches
+      all its original files.
+    - Public log: items 237-260. This item and later ones go to the next release.
+    - Next: the auditor's check of these bytes (results/PROMPT_recheck_v1_22.txt, report expected in results/RECHECK_v1_22.md),
+      then the author's go. Both must happen on 2026-11-23 UTC or the release is rebuilt.
+
+262. 2026-11-23 15:45 UTC — v1.22 PUBLISHED.
+    - Auditor's check of the assembled bytes: results/RECHECK_v1_22.md (SHA-256 2efc6c59dd158af82e2df57f29bbfce3e8071f0dfd61f9a03d7b38c1b392c419),
+      verdict "publish these bytes as v1.22", conditional on publication on 2026-11-23 UTC. Two non-blocking wording
+      observations, for future text: (1) the exploratory README's appended note says "Nothing in this exploratory folder is
+      changed" although the README itself gained that note; meant: the exploratory scientific artifacts are unchanged.
+      (2) item 255 says the forecast note's new SHA-256 is in its last section; the last section gives the older checked
+      version (adef4ab4...), the current hash is in the v1.22 manifest.
+    - Author's go: asked with the question tool after the verdict, naming that items 241-246 quote the DDT office's reply;
+      answer "Publish now".
+    - Before publishing: UTC date 2026-11-23; manifest 96439826... and release notes efcc113b... unchanged; origin/main at
+      efc6b628; QLP s0107 directory still HTTP 404 (Date: Mon, 23 Nov 2026 15:43:46 GMT;
+      results/qlp_s0107_checks/head_20261123T154346Z.txt, d59bbeb0194433f03e0a5bab8a8a8b80f2192ab14696b38e5749e7be195b51ee).
+    - Departure, stated: the publish command included an inline re-check of all manifest hashes; that check crashed on a
+      parsing error of mine (it misread the manifest table) and the shell did not stop, so the commit, tag, push and release
+      went ahead without it. Checked immediately afterwards with a corrected parser: 53 of 53 manifest hashes match the
+      committed tree, working tree clean. The auditor had verified the same 53 before. No bytes were affected.
+    - Published: commit ab7493277b8f261fab9dc68dd4dcc665d68425fb (54 files: 53 + manifest), tag v1.22, GitHub release
+      https://github.com/fergmolina/tess-transit-candidates/releases/tag/v1.22, Zenodo 10.5281/zenodo.24471113
+      (publication date 2026-11-23, archive md5 a34e28f9ae0e2c1dacd48bf8f7e41301). Commit without session link.
+    - Public log now through item 260. The next release starts at item 261 and should carry RECHECK_v1_22.md with its
+      prompt.
+
+263. 2026-11-25 16:19 UTC — Observation, metadata only. The S112 2-min target list all_targets_S112_v1.csv is published.
+    - The monitoring bot reported it (pasted by the author 2026-11-25: "80387959 ON 2-MIN LIST (all_targets_S112_v1.csv)"),
+      and I checked it independently at 2026-11-25T16:19:20Z: HTTP 200; header "Full target list for orbit 235, sector 112 /
+      Created Mon Nov 23 23:16:28 EST 2026 / Concatenation of GI astero exo bright DDT ppas spm1 GI2 exo2 lists"; 12,268
+      TICIDs; copy results/target_list_observations/all_targets_S112_v1_fetched_20261125T161920Z.csv, SHA-256
+      2b1d71c573959891648a5b1b8f6e1e1027c509294a7cdee482ca7f5b8e32f7b1.
+    - TIC 80387959 IS listed (camera 3, CCD 4, Tmag 10.52). TIC 120517801 is NOT listed.
+    - S112 v2 and the S113 and S114 lists: HTTP 404 at the same time.
+    - Effect on the locked S111+ scoring: none yet. As for S111 (item 201), this is an early observation, not the
+      designation. Under the v1.19 rule the product of record for S112 is fixed by the first complete snapshot at or after
+      the published end of S112, which the orbit table does not give yet (orbit 236 has only its first segment, item 257).
+      If 80387959 is still listed then, SPOC is its product of record for S112, and 120517801 stays QLP. The bot's wording
+      "affects which product is the record for S111+" is too broad: this list concerns S112 only, and S111 is decided by
+      its own snapshot from 2026-12-22 08:30 UTC.
+    - No photometry was accessed.
+
+264. 2026-11-30 13:58 UTC — Selection checks for TIC 317134140 (one of them LATE), and the orbit table's S112 end. Metadata only.
+    - S109: NONE. results/selection_records/317134140/S109/sel_20261130T135708Z.json (SHA-256
+      28f862e66cc05a5b93e252b3935fca250fa9f3f21eeeae85dd0bfeb932afebe6), query 2026-11-30T13:57:08.609754Z.
+    - DEPARTURE, stated: the S109 monitoring schedule was not met this time. The checks at 2026-11-23T13:41:56.488457Z and
+      2026-11-30T13:57:08.609754Z are 7 days 00:15:12.121297 apart, exceeding the locked weekly interval by 00:15:12.121297.
+      Both retained records are NONE. This does not establish continuous unavailability or exclude an intervening replaced
+      delivery. The records, selection rule and cutoff are unchanged. No retrospective check is claimed or possible.
+      Cause: the checks run only when the author opens a session; the due time (item 257, and the published monitoring
+      README) was known, no session was open between 2026-11-25 16:19 UTC and 2026-11-30 13:56 UTC, and on 2026-11-25 I
+      noted the due time without making a check. From now on I make the due checks at every session, not only near the
+      limit. This is the second late interval of this lock (the first: S108, v1.19.2 correction C1).
+    - S110: first check, NONE. results/selection_records/317134140/S110/sel_20261130T135709Z.json (SHA-256
+      5a3b64461da4737792629ba800da35538ac4bb95e7236abce3fa097b248dbf07), query 2026-11-30T13:57:10.020612Z, that is
+      4 d 09:42:10 after the sector end at which the locked rule starts the weekly checks (2026-11-26 04:15:00 UTC);
+      within the first week.
+    - Two earlier attempts at 13:56 UTC made no query and wrote no record: one refused by the tool (I passed a directory as
+      output), one failed on import (system Python without astroquery). The records above use the project environment,
+      astroquery 0.4.11, as before.
+    - Next checks due no later than 2026-12-07T13:57:08Z (S109) and 2026-12-07T13:57:10Z (S110).
+    - Orbit table (bot report pasted by the author 2026-11-30, checked independently): header "Created 2026-11-30"; against
+      the 2026-11-23 copy the only change is one added row, 112,236,2027-01-10 23:00:00,2027-01-17 16:35:00. Copy
+      results/orbit_table_snapshots/TESS_orbit_times_fetched_20261130T135731Z.csv, SHA-256
+      d25d7a896fc63e7c82e2015ebf166aae72511e629e211ef25bb7029c6980f66d. Published end of S112: 2027-01-17 16:35 UTC. S111
+      end unchanged (2026-12-22 08:30 UTC). No S113 row yet. The S112 designation snapshot is therefore due from
+      2027-01-17 16:35 UTC, under the tool's completeness conditions; the S111 one from 2026-12-22 08:30 UTC as before.
+    - No photometry was accessed.
+
+265. 2026-11-30 14:31 UTC — Selection checks, TIC 317134140, metadata only (made at session start, as decided in item 264). S109: NONE,
+    sel_20261130T143132Z.json (f39c2b86d16ef023a06beb6b95c22128553d670f94bf5b6f716ce6169d555c45), query
+    2026-11-30T14:31:33.111042Z. S110: NONE, sel_20261130T143137Z.json
+    (5485e6607ce36725e8b2dfd0e2aff13427395296cbc6209a5c3517dc5cb2d4f6), query 2026-11-30T14:31:37.303285Z. Next due no
+    later than 2026-12-07T14:31:33Z (S109) and 2026-12-07T14:31:37Z (S110).
+
+266. 2026-12-04 21:45 UTC — TIC 317134140 Sector 109: SELECTED. Metadata only; nothing downloaded or opened.
+    - The monitoring bot reported a SPOC S109 listing seen 2026-12-04T13:32:04Z (pasted by the author; availability only).
+    - My locked selection check, query 2026-12-04T21:44:53.683736Z: status SELECTED, exactly one candidate,
+      tess2026277215959-s0109-0000000317134140-0311-s_lc.fits (obsID 455722745, SPOC, prvversion spoc-6.1.1-20261030,
+      size 1,955,520 bytes, t_obs_release MJD 61377.0, pipeline field 0311). Record
+      results/selection_records/317134140/S109/sel_20261204T214453Z.json, SHA-256
+      1904554ecaa7498251131d4f78582a27fd12daa6e442758132a5edde60bbac99. Previous check 2026-11-30T14:31:33.111042Z (NONE),
+      4 d 07:13:20 earlier; within the weekly interval. Before the S109 cutoff (2027-02-28T18:55Z). Under the lock this is
+      the first eligible selected release and is never replaced by a later one. S109 monitoring ends with this record.
+    - The record is by my check, not by the bot's sighting: the bot's time is not part of the selection record.
+    - S110: NONE. sel_20261204T214505Z.json (93c6faf14c3147a16195c29351a83a488132499d1c15d0d9b98be5d4fc7f9880), query
+      2026-12-04T21:45:05.171928Z. Next S110 check due no later than 2026-12-11T21:45:05Z.
+    - Acquisition and scoring of S109 need the author's go; asked now.
+
+267. 2026-12-04 21:48 UTC — TIC 317134140 Sector 109: author's go, and run plan declared BEFORE the file is downloaded.
+    - The author answered "Go: download and score" (question tool, after item 266). The go covers the S109 s_lc.fits only:
+      not the target-pixel file, not S110, no auditor re-execution yet, no publication.
+    - Environment (.venv): Python 3.12.15, numpy 2.5.4, scipy 1.18.1, astropy 8.0.2, astroquery 0.4.11, numba 0.68.0; as
+      for S108.
+    - Pre-checks on this machine, before any S109 data: validator stage pre BOUND and stage selection BOUND with config
+      317134140_spoc_S109.json (15ee54949875d1b6f5b8e9026916921d82d984d59649adc0db4cfe4f44e32ffd, equal to the published
+      copy) and lock 58df3645...; scripts/test_317134140_lock.py 196/196 (logs/test_317134140_lock_20261204_precheck.log;
+      two earlier invocations of mine stopped on usage errors before testing anything: missing arguments, then a
+      non-fresh directory); --insample-check re-runs of S6, S87, S98, S107 in the scratchpad are byte-identical to
+      results/conformance_317134140/insample_v1.3b_S*.json (PARTIAL, INCONCLUSIVE, PASS, PARTIAL). Scorer f3f55c0d...,
+      selection tool 600e9504..., validator f3bca692... as locked. The public manifest tesscurl_sector_109_lc.sh names
+      0000000317134140 once.
+    - Plan, each step once:
+      (1) spoc_selection.py acquire --selection results/selection_records/317134140/S109/sel_20261204T214453Z.json
+          --out-dir results/test_317134140/S109/lc --record results/test_317134140/S109/acquisition_S109.json
+      (2) python -I scripts/prereg_spoc_317134140.py --config configs/conformance/317134140_spoc_S109.json --lc <that file>
+          --out results/test_317134140/S109/result_S109.json   (no --insample-check)
+      (3) validate_nonclock_inputs.py --lock configs/conformance/LOCK_2026-10-24_317134140.json --stage result with the
+          config, selection, acquisition, light curve and result.
+      Full output goes to logs/score_317134140_S109_20261204.log.
+    - Failure rule: the FITS is opened by nothing but the scorer until the result is bound. On an exception, INVALID_INPUT
+      or REFUSED at any step I stop, keep every file and report to the author; no re-run, edit or workaround.
+
+268. 2026-12-04 21:48 UTC — TIC 317134140 Sector 109 SCORED: outcome PARTIAL (locked scorer v1.3, one run, result bound). Local only; not published.
+    - Acquisition 2026-12-04T21:48:21.108846Z: tess2026277215959-s0109-0000000317134140-0311-s_lc.fits, 1,955,520 bytes (as in
+      the selection record), SHA-256 ff23e2451a07453880be2c632a1126d64a8d43bfb832d48bb0ba9557afd98aa1. Acquisition record
+      results/test_317134140/S109/acquisition_S109.json (ab408b436d66c256b3c4398e49d423ff536869ffaaaabc99e3db937af8c83e10).
+      Header: PROCVER spoc-6.1.1-20261030, DATA_REL 147, DATE 2026-11-19, camera 2, CCD 2.
+    - Scorer run started 21:48:21Z, once, without --insample-check. Result results/test_317134140/S109/result_S109.json
+      (SHA-256 2f44635d8fa6c51a7e54f88792f6231f08052cbb9112b13dc5888b3738e618f3). validate_nonclock_inputs.py --stage result:
+      BOUND (lock 58df364513d9d2bd). Full output: logs/score_317134140_S109_20261204.log
+      (4693da8d9ccb7f10e3f421660d9214741d13110d78f24be63b53cd3f42c06520). Each of the three planned steps ran once, rc 0.
+    - Clause A: A_CONSISTENT. Depth 207.1 ppm, random-phase sigma 63.8 ppm (depth/sigma 3.24; nominal 1.96-sigma interval
+      82.0 to 332.2 ppm, overlapping the frozen band 145-225 ppm). 25 of 47 predicted events eligible; 200 shifts.
+      10,964 cadences after preprocessing; 451 removed by the TOI-2514.01 mask.
+    - Clause B: B_NOT_TOP3. Top 3 blind BLS peaks: 0.99025 d (SDE 5.79), 0.57536 d (SDE 4.76), 4.28798 d (SDE 4.72). None is
+      within 0.1 % of 0.5718634 d. The second peak is 0.61 % from the frozen period, outside the locked tolerance; it does
+      not count. alias_hits is empty.
+    - Outcome by the ordered rule: PARTIAL (exactly one of A_CONSISTENT / B_TOP3). Per the lock: only PASS meets both frozen
+      clauses; PARTIAL is not a confirmation. Same outcome and clause values as S108 (item 226). The depth/sigma ratio and
+      the 1.96-sigma interval are nominal: no established coverage, not a significance claim.
+    - Data statement, scoped: for S109 of TIC 317134140, only the selected s_lc.fits was downloaded, and it was opened only
+      by the locked scorer and the validator. No target-pixel file. No S110 data of this star were downloaded or opened.
+      (The 2026-10-20 erratum on the unopened 206620592 S106 cutout is unaffected.)
+    - The result files and the light curve are set read-only. Nothing else has been run on the S109 file.
+    - Next: S110 selection check due no later than 2026-12-11T21:45:05Z. Publication of the S109 result (with items 261-268,
+      including the late S109 check of item 264 and RECHECK_v1_22.md) needs assembly, auditor check and the author's go. An
+      auditor re-execution and any exploratory look at S109 are separate decisions of the author.
+
+269. 2026-12-04 21:50 UTC — Auditor re-execution of the S109 scoring: declared. The author asked for the auditor's prompt after item 268,
+    which I take as the go for an independent computational reproduction of the Sector 109 result, as for Sector 108
+    (item 252). Prompt results/PROMPT_reproduction_S109.txt (SHA-256 263a386d7fe6fbcd3f8a6d535e2487fe3a9d5a6f28333fa159bfdf9c6e8759af); report expected in
+    results/REPRODUCTION_S109_auditor.md, records under results/reproduction_317134140_S109_auditor/. It asks for a fresh
+    environment and a fresh MAST download if possible, one run to a new output, a field-by-field comparison, and a check of
+    items 264-268 against the retained files. It is a reproducibility check, not a second observational test; the outcome
+    of record stays the run of 2026-12-04. No same-operator re-execution has been made; the run of record is the only
+    execution so far.
+
+270. 2026-12-04 22:28 UTC — Auditor's computational reproduction of the S109 scoring received: results/REPRODUCTION_S109_auditor.md (SHA-256
+    86ef06d81afad9f56bfa76554c8521d332b44016524ededa609f231c03948dbd), records under
+    results/reproduction_317134140_S109_auditor/. The result of record (2f44635d...) and the light curve (ff23e245...) are
+    unchanged (hashes re-checked).
+    - The auditor's short account, quoted: "On 2026-12-04, the Codex auditor independently downloaded the same Sector 109
+      light curve and verified its original SHA-256. One execution of the unchanged locked scorer in a fresh environment
+      matching the recorded software versions, including Numba 0.68.0, returned PARTIAL; the binding validator returned BOUND.
+      Exact equality was not achieved: seven floating-point leaves differed by at most 4.54 × 10⁻¹² in their respective units,
+      while all counts, peak periods, clauses, the stacked depth and the outcome agreed exactly. The original result remains
+      the outcome of record. This is a same-host computational reproduction, not another observational test or an independent
+      implementation."
+    - The seven leaves are sigma_ppm and the depth_ppm and sde of the three BLS peaks, as for S108. Its output SHA-256 is
+      638d326dfed88a8eccc42a9191c89ad544001d06a1a2cb0dfabc46c1e664b18e. This time Numba matched (0.68.0), so the Numba
+      version difference named as a possible lead after S108 (item 255) does not explain differences of this kind. The
+      cause is not established.
+    - CLARIFICATION to item 264, in the auditor's words: "The two unsuccessful preparatory command batches each attempted
+      S109 and S110, for four failed selector invocations in total. Two refused existing output directories and two failed
+      on the missing astroquery import; none issued a MAST query or wrote a record."
+    - QUALIFICATION to items 267-268, accepted: my shell wrapper for the run stopped on non-zero return codes of the
+      acquisition and the scorer, but did not test the scorer's output label before validating, and did not stop on a
+      failed validator return code. The scorer exits 0 also for INVALID_INPUT and REFUSED, so the wrapper did not fully
+      enforce the failure rule stated in item 267. It did not matter in this run (output PARTIAL, validator BOUND, rc 0).
+      For S110 the wrapper will stop and keep outputs on those labels and on a failed validator. No locked code changes
+      and no re-run of S109.
+    - Also noted from the report: the precheck log logs/test_317134140_lock_20261204_precheck.log holds only the
+      successful run (my two earlier usage errors overwrote into the same file name and are evidenced only in the session
+      record); the order "plan before download" rests on local session time stamps (21:48:04.934 plan command, 21:48:14.885
+      run command), not on a public time stamp; t_obs_release 61377.0 is 2026-12-03 and is not proof of first availability.
+    - To carry into the public account: the late check (item 264), the failed exact comparison, two complete S109 scorer
+      executions and two successful light-curve downloads now exist, PARTIAL is not a confirmation, nominal error figures.
+    - S110 selection check at 2026-12-04T22:28:27.017380Z: NONE (sel_20261204T222826Z.json,
+      f02b1562e82c6a064cf4c269a5075da066e4a8d5c0ab18e84c7da479bf678027). Next due no later than 2026-12-11T22:28:27Z.
+
+271. 2026-12-04 22:32 UTC — Author said "do it" to my recommendation: assemble v1.23 with the Sector 109 result, and set up a scheduled
+    check. Plan for v1.23 (LOCAL assembly; publication needs the auditor's check of the exact bytes and the author's go).
+    - Content: (1) scoring_317134140_s108_s110/results/S109/: RESULT_S109.md (new note, written today, SHA-256 in the
+      manifest), result_S109.json, acquisition_S109.json, the scoring log and the pre-check log. (2) reproduction/S109/: the
+      auditor's report and public copies of its records (temporary paths and the name of the local session file redacted;
+      no FITS), with a README. (3) Dated notes appended to the scoring README, the monitoring README and the registration
+      of TIC 317134140; a README block; CITATION 1.23. (4) monitoring/: the S109 selection records of 2026-11-30 (two) and
+      2026-12-04 (SELECTED), the four S110 records, the orbit table of 2026-11-30, the S112 2-min target list as observed on
+      2026-11-25, and QLP directory status checks. (5) reviews_v1_23/: the v1.22 re-check (temporary paths redacted) with
+      its prompt, and the S109 reproduction prompt. (6) Public log items 261-271.
+    - Stated in the public text: the late weekly check (item 264) with the count clarification of item 270; the wrapper
+      qualification (item 270); the failed exact comparison; that two sectors with the same outcome are separate results
+      with no combined rule; PARTIAL is not a confirmation; nominal error figures.
+    - Not included: any exploratory look at S109 (none has been made; my recommendation is one declared analysis after
+      S110). No lock, config, scorer, validator, prediction CSV or earlier result changes.
+    - QLP status at assembly: s0106 and s0107 directories, results/qlp_s0106_checks/head_20261204T223202Z.txt and
+      results/qlp_s0107_checks/head_20261204T223202Z.txt.
+    - The bytes are dated by the UTC day of assembly; if publication slips to another UTC day the release is rebuilt.
+
+272. 2026-12-04 22:39 UTC — v1.23 ASSEMBLED locally (scripts/assemble_v1_23.py, SHA-256 6e8731308af35b81224a2c5c27f9051a39aa6bb232f56c98d3de19b4789b7d75; public_release HEAD still ab749327, nothing committed).
+    - Three runs of the assembler, stated: (1) stopped on an assertion of mine before any write (it looked for the word FAIL
+      in the pre-check log, where test names contain it); (2) assembled 67 files, which I discarded unpublished after my own
+      review, for three points: the cause of the late check was stated as fact in the monitoring README (now author-reported,
+      with the missed opportunity of 2026-11-25); the release notes said QLP Sectors 106 and 107 were "not available" (now:
+      the directories answered HTTP 404); and RESULT_S109.md names the published design-sector files for the training
+      re-runs, which I had compared only with the local copies (now compared and asserted: byte-identical). public_release was
+      reset to v1.22 and results/vet/317134140/PREREGISTRATION.md restored from v1.22 before (3), the build that stands.
+    - 67 files: 6 changed (CITATION.cff, DECISIONS.md, README.md, monitoring/README.md, the scoring README, the registration
+      of TIC 317134140) and 61 new. Manifest public_release/MANIFEST_v1.23.md, SHA-256 1bd810444d7d5b3168b7f13db8694e4be40b2e5c092f9654bac6687ae5219cc4; release notes
+      zenodo_upload/RELEASE_NOTES_v1.23.md, a417e9a6c029b4f20880b9bfd6c465750d2dcf83230bdfc66ffdb2c55f6db37f. RESULT_S109.md a7cfd0b5dc2484274b4dfdcd8d8f1516a947230b4315df2939380f24620a6879.
+    - Self-check: 67 of 67 manifest hashes match; the public copies of the S109 result bind under the public lock and
+      validator (BOUND); no prediction CSV, lock, config, scorer, validator, S108 result or published record changed
+      (asserted); scan for session links, addresses, names, temporary and private paths passed before and after writing.
+      Redactions in the auditor's records: its temporary path in 18 files (46 occurrences) and the file name of my local
+      session record in author_journal_check.json. That file publishes time stamps, line numbers and command excerpts from
+      the local session record; read in full, nothing private found; named to the author in the go question.
+    - Public log: items 261-271. This item and later ones go to the next release.
+    - Next: the auditor's check of these bytes (results/PROMPT_recheck_v1_23.txt, SHA-256 5b9b6a472da51159aaed67233af07e40f678e996dd0b5290c200ca84a94b961a; report expected in
+      results/RECHECK_v1_23.md), then the author's go. Both must happen on 2026-12-04 UTC or the release is rebuilt.
+    - Scheduled check: not created yet at this time; see the next item.
+
+273. 2026-12-04 22:39 UTC — Scheduled Sector 110 selection check created (the author's "do it", item 271). A recurring job in the current
+    working session (id 3547cbfa), every second day of the month at about 10:17 local time; first run reported for Dec 5
+    10:47 local. It runs spoc_selection.py select for TIC 317134140 Sector 110 (metadata only), logs the record, and on
+    SELECTED, AMBIGUOUS or INCOMPLETE stops and asks the author: no acquisition, no download. Limits, stated: the job lives
+    only in this session (it is gone if the session ends), runs only while the session is idle, and expires after 7 days.
+    It is a backup, not a replacement for a check at every session; the next check stays due no later than
+    2026-12-11T22:28:27Z regardless. A record it writes after the v1.23 assembly is not in v1.23.
+
+274. 2026-12-05 15:47 UTC — Scheduled Sector 110 selection check for TIC 317134140 (job 3547cbfa, item 273), metadata only: status NONE (no candidates). query_utc 2026-12-05T15:47:12.681148Z; record results/selection_records/317134140/S110/sel_20261205T154712Z.json, SHA-256 8e8bddee13baef4de0f13f35c17dd0fa85357e3fa4be8b22bcf62d197b32f245. Interval since the previous check (2026-12-04T22:28:27Z): about 17 h 19 min. Nothing acquired, downloaded or opened.
+    - Next Sector 110 check due no later than 2026-12-12T15:47:12Z.
+    - v1.23: the assembled bytes are dated 2026-12-04 UTC and were not published on that date (no results/RECHECK_v1_23.md;
+      public_release HEAD still ab749327, the assembly uncommitted). By item 272 they must be rebuilt with the new date
+      before any auditor check. This record is not in that assembly; a rebuild should include it.
+
+275. 2026-12-07 14:55 UTC — Sector 110 selection check and the orbit table's first Sector 113 row. Metadata only; no photometry accessed.
+    - TIC 317134140 Sector 110: status NONE. query_utc 2026-12-07T14:55:08.207319Z; record
+      results/selection_records/317134140/S110/sel_20261207T145508Z.json, SHA-256
+      110c33e891d75010ab1ada927178b51f92c94aef7ddc13cd62958bd2d229b878. Previous check 2026-12-05T15:47:12Z (item 274).
+      Next due no later than 2026-12-14T14:55:08Z.
+    - Orbit table (bot report pasted by the author 2026-12-07, "orbit table lists Sector 113"; checked independently): my fetch
+      at 2026-12-07 14:55:15 UTC, HTTP 200, 16,324 B, Last-Modified 2026-12-07 05:09:17 GMT, footer "Created 2026-12-07":
+      results/orbit_table_snapshots/TESS_orbit_times_fetched_20261207T145515Z.csv, SHA-256
+      5d573246801cbac19fe410683d9924c747ccbcb4dc16961ba551ccbcd4910490. Against the 2026-11-30 copy:
+      (a) one added row, 113,237,2027-01-17 21:35:00,2027-01-23 21:45:00: the first segment of orbit 237. It gives the start
+      of Sector 113, not its end; the S113 designation snapshot has no due time yet.
+      (b) four rows that were all labelled 102,215 (2026-03-27 to 2026-05-04) are replaced by six rows: 102/215 (two
+      segments, with a new break 2026-04-02 11:25 to 13:00), 102/216 (two segments, new break 2026-04-15 15:05 to 20:05)
+      and 103/217 (two segments). Sectors 102-103 are past sectors and are not test sectors of any lock here; I have not
+      checked whether any earlier note of this project used the old labels of those rows, and no conclusion is drawn.
+    - Ends unchanged: S111 2026-12-22 08:30 UTC, S112 2027-01-17 16:35 UTC.
+
+276. 2026-12-07 14:56 UTC — v1.23 REBUILD PLAN (the author's "continue", 2026-12-07, after my note that the 2026-12-04 assembly is stale). The assembly of item 272 was dated 2026-12-04, was never sent to the auditor (no results/RECHECK_v1_23.md) and was not published; by item 272 it is rebuilt, not reused.
+    - Steps: public_release reset to v1.22 (ab749327; uncommitted changes and untracked files of the old assembly removed);
+      results/vet/317134140/PREREGISTRATION.md restored from v1.22; the old release notes deleted; scripts/assemble_v1_23.py
+      edited and run with the date of the day. The old prompt is kept as
+      results/PROMPT_recheck_v1_23_superseded_20261204.txt; a new results/PROMPT_recheck_v1_23.txt is written after the build.
+    - Changes against the 2026-12-04 assembly, all additions: the Sector 110 records of 2026-12-05 and 2026-12-07 (items 274,
+      275); the orbit table of 2026-12-07 (item 275: first Sector 113 row; Sectors 102-103 rows relabelled); new QLP status
+      requests of today, s0106 and s0107 directories, both HTTP 404 (Date: Mon, 07 Dec 2026 14:56:06 GMT;
+      results/qlp_s0106_checks/head_20261207T145606Z.txt and results/qlp_s0107_checks/head_20261207T145606Z.txt, both SHA-256
+      4937dbb186df651c5e19853eff38bc28fffbde2765995dc77292da374d629f94; status requests only); public log items 261-276
+      instead of 261-271; the release notes say that the release was first assembled on 2026-12-04 and rebuilt.
+    - Unchanged: RESULT_S109.md (a7cfd0b5...), the result, the auditor's records, every lock, config, scorer, validator and
+      prediction file. No exploratory look at Sector 109. No Sector 110 data.
+    - Then: self-check, the auditor's check of the exact bytes, the author's go, all on the same UTC day, or rebuild again.

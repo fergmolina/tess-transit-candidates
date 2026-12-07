@@ -1,0 +1,14 @@
+{
+ "record": "spoc_acquisition",
+ "version": "1.0",
+ "selection_file": "sel_20261204T214453Z.json",
+ "selection_sha256": "1904554ecaa7498251131d4f78582a27fd12daa6e442758132a5edde60bbac99",
+ "tic": 317134140,
+ "sector": 109,
+ "mode": "mast_download",
+ "data_uri": "mast:TESS/product/tess2026277215959-s0109-0000000317134140-0311-s_lc.fits",
+ "filename": "tess2026277215959-s0109-0000000317134140-0311-s_lc.fits",
+ "file_sha256": "ff23e2451a07453880be2c632a1126d64a8d43bfb832d48bb0ba9557afd98aa1",
+ "size": 1955520,
+ "download_utc": "2026-12-04T21:48:21.108846Z"
+}

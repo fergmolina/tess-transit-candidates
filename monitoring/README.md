@@ -105,3 +105,51 @@ of TIC 317134140, already scored in v1.20, was re-executed; see `../scoring_3171
   Sectors 111 to 114; only the per-sector 2-minute target lists do (`../scoring_s111_80387959_120517801/`).
 
 Log entries: DECISIONS 237-260.
+
+
+---
+
+## New records, 2026-12-07 (v1.23)
+
+Except for the Sector 109 light curve of TIC 317134140, which was acquired and scored (see
+`../scoring_317134140_s108_s110/results/S109/`), the work reported here used archive listings, mission tables and status requests
+only. This statement is limited to that work; it does not supersede the Sector 106 data-availability erratum of 2026-10-20, and the
+authors' non-examination statement remains an attestation.
+
+- `selection_records_317134140/S109/sel_20261130T135708Z.json` and `sel_20261130T143132Z.json`: checks at 2026-11-30 13:57:08 and
+  14:31:33 UTC. Both say `NONE`.
+- **Late check.** One weekly check was late: the Sector 109 checks at 2026-11-23 13:41:56 and 2026-11-30 13:57:08 UTC are 7 days 0 h 15 min 12 s apart, 15 min 12 s over the locked limit. Both say `NONE`; that does not establish continuous unavailability or exclude a delivery that appeared and was replaced in between. Author-reported cause, not provable from the records: the checks are made only in working
+  sessions; none was open between 2026-11-25 16:19 UTC and the late check, and in the session of 2026-11-25 the due time was noted
+  but no check was made. This is the second late interval under this lock (the first is in `../corrections/CORRECTION_v1.19.1_2026-11-10.md`, C1).
+  Before the first check of 2026-11-30, four invocations of the selection tool failed on usage errors; none issued a query or wrote
+  a record.
+- `selection_records_317134140/S109/sel_20261204T214453Z.json`: check at 2026-12-04 21:44:53 UTC. It says `SELECTED`, with exactly
+  one candidate. This is the first `SELECTED` record for Sector 109 and it ends the Sector 109 checks. It was made after a daily
+  metadata monitor reported the listing; the record of selection is this check, not the monitor's sighting.
+- Intervals between consecutive Sector 109 checks since the last note: 7 d 0 h 15 min (late), 0 d 0 h 34 min and 4 d 7 h 13 min.
+- `selection_records_317134140/S110/`: the first six Sector 110 checks, at 2026-11-30 13:57:10 and 14:31:37 UTC, 2026-12-04
+  21:45:05 and 22:28:27 UTC, 2026-12-05 15:47:12 UTC and 2026-12-07 14:55:08 UTC. All say `NONE`. The first was made 4 d 9 h 42 min after the sector end at which the locked rule
+  starts the weekly checks (2026-11-26 04:15 UTC); the following intervals are 0 d 0 h 34 min, 4 d 7 h 13 min, 0 d 0 h 43 min, 0 d 17 h 18 min and 1 d 23 h 7 min.
+  The next check is due no later than 2026-12-14 14:55 UTC.
+- `orbit_table/TESS_orbit_times_fetched_20261130T135731Z.csv`: the mission's orbit table as served on 2026-11-30. It adds one row
+  to the 2026-11-23 copy, the second segment of orbit 236, which gives the end of Sector 112 as 2027-01-17 16:35 UTC. The end of
+  Sector 111 is unchanged (2026-12-22 08:30 UTC). That copy has no Sector 113 row.
+- `orbit_table/TESS_orbit_times_fetched_20261207T145515Z.csv`: the orbit table as served on 2026-12-07 (footer "Created
+  2026-12-07"). Against the 2026-11-30 copy it adds the first Sector 113 row, the first segment of orbit 237 (2027-01-17 21:35 to
+  2027-01-23 21:45 UTC). That gives the start of Sector 113, not its end. It also replaces four rows that were all labelled
+  Sector 102, orbit 215 (2026-03-27 to 2026-05-04) by six rows labelled 102/215, 102/216 and 103/217, with two new breaks
+  (2026-04-02 11:25 to 13:00 and 2026-04-15 15:05 to 20:05 UTC). Sectors 102 and 103 are not test sectors of any lock here. Whether
+  any earlier note of this project used the old labels of those rows has not been checked. The ends of Sectors 111 and 112 are
+  unchanged.
+- `target_lists/all_targets_S112_v1_fetched_20261125T161920Z.csv`: the mission's 2-minute target list for Sector 112 as served on
+  2026-11-25 (created 2026-11-23; 12,268 targets). TIC 80387959 is on it (camera 3, CCD 4); TIC 120517801 is not. This is an early
+  observation, not a designation: under the v1.19 rule the product of record for Sector 112 is fixed by the first complete snapshot
+  at or after the published end of that sector (`../scoring_s111_80387959_120517801/`). The lists for Sectors 113 and 114 were not
+  posted on that date.
+- `qlp_s0107_checks/head_20261123T154346Z.txt`, and `head_20261204T223202Z.txt` and `head_20261207T145606Z.txt` in both
+  `qlp_s0106_checks/` and `qlp_s0107_checks/`: status line and date of header requests to the QLP Sector 107 and Sector 106
+  directories at MAST. All answered HTTP 404 (2026-11-23 15:43:46 GMT, just before v1.22 was published; 2026-12-04 22:32:03 GMT,
+  when this release was first assembled; 2026-12-07 14:56:06 GMT, when it was rebuilt). They are status requests; no data product was requested. They do not establish the first
+  availability time of every QLP light curve.
+
+Log entries: DECISIONS 261-276.

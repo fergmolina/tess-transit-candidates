@@ -1,0 +1,72 @@
+{
+ "version": "1.3",
+ "script_sha256": "f3f55c0d74733f8aa4ee6264b99c29c547990d885d5cfdd2c29c43c47baa1613",
+ "lc_file": "tess2026277215959-s0109-0000000317134140-0311-s_lc.fits",
+ "lc_sha256": "ff23e2451a07453880be2c632a1126d64a8d43bfb832d48bb0ba9557afd98aa1",
+ "helper_sha256": {
+  "tsearch": "3b691ffc47054cb898b199fa19f0e952a04c3574833de0154eb03ae9bbe54b05",
+  "search_pipeline": "34e56bb1016ac31c45c73aed4115301cdcbab46977363dbb57ab060178ef2415"
+ },
+ "software": {
+  "python": "3.12.15",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "astropy": "8.0.2",
+  "wotan": "2.0"
+ },
+ "spoc_pipeline_field": "0311",
+ "config_sha256": "15ee54949875d1b6f5b8e9026916921d82d984d59649adc0db4cfe4f44e32ffd",
+ "sector": 109,
+ "provenance": {
+  "ORIGIN": "NASA/Ames",
+  "TICID": "317134140",
+  "SECTOR": "109",
+  "PROCVER": "spoc-6.1.1-20261030",
+  "DATA_REL": "147",
+  "DATE": "2026-11-19",
+  "CAMERA": "2",
+  "CCD": "2",
+  "TIMESYS": "TDB",
+  "TIMEREF": "SOLARSYSTEM",
+  "TIMEUNIT": "d",
+  "BJDREFI": "2457000",
+  "BJDREFF": "0.0"
+ },
+ "n_cadences": 10964,
+ "toi_mask_removed": 451,
+ "depth_ppm": 207.0728665077848,
+ "sigma_ppm": 63.823163186790886,
+ "n_eligible": 25,
+ "n_predicted": 47,
+ "n_null": 200,
+ "clause_a": "A_CONSISTENT",
+ "clause_b": "B_NOT_TOP3",
+ "top3": [
+  {
+   "period": 0.9902509263381545,
+   "t0": 4319.4492736727425,
+   "duration_h": 1.0,
+   "n_transits": 16,
+   "sde": 5.793283265604951,
+   "depth_ppm": 362.59970932482844
+  },
+  {
+   "period": 0.5753627340939813,
+   "t0": 4319.378440339409,
+   "duration_h": 1.0,
+   "n_transits": 28,
+   "sde": 4.756853248206576,
+   "depth_ppm": 266.0927933803799
+  },
+  {
+   "period": 4.287983594864557,
+   "t0": 4319.801357006076,
+   "duration_h": 1.5,
+   "n_transits": 4,
+   "sde": 4.724095574611133,
+   "depth_ppm": 682.984873348377
+  }
+ ],
+ "alias_hits": [],
+ "outcome": "PARTIAL"
+}

@@ -1,0 +1,8 @@
+{
+  "label": "download2",
+  "attempt": 2,
+  "start_utc": "2026-12-04T22:16:37.229483+00:00",
+  "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3ATESS%2Fproduct%2Ftess2026277215959-s0109-0000000317134140-0311-s_lc.fits",
+  "destination": "/Users/fernando/Desktop/NASA/results/reproduction_317134140_S109_auditor/lc_attempt2/tess2026277215959-s0109-0000000317134140-0311-s_lc.fits",
+  "status": "started"
+}

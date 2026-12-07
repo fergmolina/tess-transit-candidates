@@ -1,0 +1,42 @@
+{"label": "env_install_retry", "command": ["[auditor temporary path redacted]", "-I", "-B", "-m", "pip", "--disable-pip-version-check", "--cache-dir", "[auditor temporary path redacted]", "install", "--index-url", "https://pypi.org/simple", "--retries", "0", "--timeout", "25", "-r", "/Users/fernando/Desktop/NASA/results/reproduction_317134140_S109_auditor/requirements_requested.txt"], "start_utc": "2026-12-04T22:17:01.813282+00:00", "status": "started"}
+Collecting numpy==2.5.4 (from -r /Users/fernando/Desktop/NASA/results/reproduction_317134140_S109_auditor/requirements_requested.txt (line 1))
+  Downloading numpy-2.5.4-cp312-cp312-macosx_14_0_arm64.whl.metadata (6.6 kB)
+Collecting scipy==1.18.1 (from -r /Users/fernando/Desktop/NASA/results/reproduction_317134140_S109_auditor/requirements_requested.txt (line 2))
+  Downloading scipy-1.18.1-cp312-cp312-macosx_14_0_arm64.whl.metadata (62 kB)
+Collecting astropy==8.0.2 (from -r /Users/fernando/Desktop/NASA/results/reproduction_317134140_S109_auditor/requirements_requested.txt (line 3))
+  Downloading astropy-8.0.2-cp311-abi3-macosx_11_0_arm64.whl.metadata (11 kB)
+Collecting wotan==2.0 (from -r /Users/fernando/Desktop/NASA/results/reproduction_317134140_S109_auditor/requirements_requested.txt (line 4))
+  Downloading wotan-2.0-py3-none-any.whl.metadata (15 kB)
+Collecting numba==0.68.0 (from -r /Users/fernando/Desktop/NASA/results/reproduction_317134140_S109_auditor/requirements_requested.txt (line 5))
+  Downloading numba-0.68.0-cp312-cp312-macosx_12_0_arm64.whl.metadata (2.8 kB)
+Collecting llvmlite==0.50.0 (from -r /Users/fernando/Desktop/NASA/results/reproduction_317134140_S109_auditor/requirements_requested.txt (line 6))
+  Downloading llvmlite-0.50.0-cp312-cp312-macosx_12_0_arm64.whl.metadata (5.1 kB)
+Collecting astropy-iers-data==0.2026.10.12.1.3.27 (from -r /Users/fernando/Desktop/NASA/results/reproduction_317134140_S109_auditor/requirements_requested.txt (line 7))
+  Downloading astropy_iers_data-0.2026.10.12.1.3.27-py3-none-any.whl.metadata (3.4 kB)
+Collecting packaging==26.3 (from -r /Users/fernando/Desktop/NASA/results/reproduction_317134140_S109_auditor/requirements_requested.txt (line 8))
+  Downloading packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+Collecting pyerfa==2.0.1.5 (from -r /Users/fernando/Desktop/NASA/results/reproduction_317134140_S109_auditor/requirements_requested.txt (line 9))
+  Downloading pyerfa-2.0.1.5-cp39-abi3-macosx_11_0_arm64.whl.metadata (5.7 kB)
+Collecting PyYAML==6.0.3 (from -r /Users/fernando/Desktop/NASA/results/reproduction_317134140_S109_auditor/requirements_requested.txt (line 10))
+  Downloading pyyaml-6.0.3-cp312-cp312-macosx_11_0_arm64.whl.metadata (2.4 kB)
+Downloading numpy-2.5.4-cp312-cp312-macosx_14_0_arm64.whl (5.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.5/5.5 MB 27.3 MB/s  0:00:00
+Downloading scipy-1.18.1-cp312-cp312-macosx_14_0_arm64.whl (20.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 20.5/20.5 MB 63.7 MB/s  0:00:00
+Downloading astropy-8.0.2-cp311-abi3-macosx_11_0_arm64.whl (6.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.7/6.7 MB 40.3 MB/s  0:00:00
+Downloading wotan-2.0-py3-none-any.whl (40 kB)
+Downloading numba-0.68.0-cp312-cp312-macosx_12_0_arm64.whl (2.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.8/2.8 MB 46.3 MB/s  0:00:00
+Downloading llvmlite-0.50.0-cp312-cp312-macosx_12_0_arm64.whl (40.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 40.5/40.5 MB 56.8 MB/s  0:00:00
+Downloading astropy_iers_data-0.2026.10.12.1.3.27-py3-none-any.whl (2.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 32.0 MB/s  0:00:00
+Downloading packaging-26.3-py3-none-any.whl (129 kB)
+Downloading pyerfa-2.0.1.5-cp39-abi3-macosx_11_0_arm64.whl (329 kB)
+Downloading pyyaml-6.0.3-cp312-cp312-macosx_11_0_arm64.whl (173 kB)
+Installing collected packages: PyYAML, packaging, numpy, llvmlite, astropy-iers-data, scipy, pyerfa, numba, wotan, astropy
+
+Successfully installed PyYAML-6.0.3 astropy-8.0.2 astropy-iers-data-0.2026.10.12.1.3.27 llvmlite-0.50.0 numba-0.68.0 numpy-2.5.4 packaging-26.3 pyerfa-2.0.1.5 scipy-1.18.1 wotan-2.0
+
+{"label": "env_install_retry", "command": ["[auditor temporary path redacted]", "-I", "-B", "-m", "pip", "--disable-pip-version-check", "--cache-dir", "[auditor temporary path redacted]", "install", "--index-url", "https://pypi.org/simple", "--retries", "0", "--timeout", "25", "-r", "/Users/fernando/Desktop/NASA/results/reproduction_317134140_S109_auditor/requirements_requested.txt"], "start_utc": "2026-12-04T22:17:01.813282+00:00", "status": "completed", "end_utc": "2026-12-04T22:17:11.017335+00:00", "exit_code": 0}
