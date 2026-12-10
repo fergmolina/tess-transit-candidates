@@ -3097,3 +3097,114 @@
     - Unchanged: RESULT_S109.md (a7cfd0b5...), the result, the auditor's records, every lock, config, scorer, validator and
       prediction file. No exploratory look at Sector 109. No Sector 110 data.
     - Then: self-check, the auditor's check of the exact bytes, the author's go, all on the same UTC day, or rebuild again.
+
+277. 2026-12-07 14:57 UTC — v1.23 REBUILT locally per item 276 (scripts/assemble_v1_23.py, now SHA-256 290147b4cfae9464280343eaed7851e628608c669141fc28641890498b212d19; one run, no stop; public_release HEAD still ab749327, nothing committed).
+    - 72 files: 6 changed, 66 new (the 67 of item 272 plus two Sector 110 records, the orbit table of 2026-12-07 and two QLP
+      status checks). Manifest public_release/MANIFEST_v1.23.md, SHA-256
+      b1e7a83ff45dfe7906335091f5f5ef2f00e5fbd035292146d544d1a8654ba5d3; release notes zenodo_upload/RELEASE_NOTES_v1.23.md,
+      9d16c6276827ab9dd2aae0d5f935b42e9335bbd15cbce51343fd51329d02617c. RESULT_S109.md unchanged (a7cfd0b5...).
+    - Self-check: 72 of 72 manifest hashes match; manifest set equals git changed + untracked; local and public registration
+      of TIC 317134140 equal; the assembler's own assertions (public copies BOUND, no locked file changed, scans, orbit-table
+      differences row by row) passed. Public log: items 261-276.
+    - Note: item 274 gave the interval between the checks of 2026-12-04 and 2026-12-05 as "about 17 h 19 min"; from the
+      records it is 17 h 18 min 45 s, printed in the release as 0 d 17 h 18 min (truncated).
+    - Prompt for the auditor: results/PROMPT_recheck_v1_23.txt, SHA-256 dda8cdb810c8802cbb88f6fc30bdcc27ec4abbf6e2811e74e1da1afdfbd71ab8. Report expected in
+      results/RECHECK_v1_23.md. The check and the author's go must both happen on 2026-12-07 UTC or the release is rebuilt.
+
+278. 2026-12-07 15:00 UTC — Corrections after my review of the rebuild, before the prompt went to the auditor. The release bytes of item 277 are unchanged.
+    - Correction to item 276: "all additions" is inexact. The rebuild also replaced text of the 2026-12-04 assembly: the date
+      mark of every dated note, the CITATION date and the manifest header; "last NONE at" and "next check is due" for Sector
+      110; "first four" to "first six" checks with two more intervals; the QLP sentence; "There is no Sector 113 row yet" to
+      "That copy has no Sector 113 row"; the range 261-271 to 261-276; the counts in the manifest header. None of that
+      assembly was ever published. Item 276 is in the public log of v1.23 as written; this correction goes to the next
+      release unless the auditor asks for it in this one.
+    - The prompt of item 277 (dda8cdb8...) was rewritten before use: build history as four runs, the list above, the interval
+      note of item 277, and that the scheduled check may add a record during the audit. Prompt now SHA-256
+      b10ce429d2a9d89e212c94695333673cb17012f798611f652e09c4b6f8e05356 (results/PROMPT_recheck_v1_23.txt).
+    - Kept for the record in results/v1_23_build_history/: the assembler as run on 2026-12-04 (SHA-256 6e873130..., as in
+      item 272), its diff against the current assembler (612267c8...), and the four training-sector re-run outputs of
+      2026-12-04 that the assembler compares (the assembler itself still reads them from the session's temporary folder).
+
+279. 2026-12-07 15:23 UTC — Auditor's re-check of the assembled v1.23 received: results/RECHECK_v1_23.md (SHA-256 8c4b1ecede49e02009d8d7079dc1c41b17883aba2b7a3d3c919807079bc62d5c). Verdict: "publish these bytes as v1.23", for publication on 2026-12-07 UTC.
+    - Two minor, non-blocking observations, both for the next release: (1) item 276's "all additions" is inaccurate (local
+      correction, item 278; the auditor's wording: "The rebuild added the listed records and also updated dates, counts,
+      monitoring deadlines and descriptive wording; the scientific records were unchanged."); (2) the short wrapper summaries
+      (result note, READMEs, release notes) name the missing scorer-label guard but not that the wrapper "also did not stop
+      on a failed validator return code"; public item 270 and the auditor's report carry both.
+    - The auditor states what it did not do (no assembler, scorer or validator run; no FITS read; no MAST query) and that the
+      four runs and resets are a retained build account, not events it witnessed.
+    - Checked before asking the author: UTC date 2026-12-07; manifest b1e7a83f... and release notes 9d16c627... unchanged;
+      72 of 72 manifest hashes match; public_release HEAD and origin/main both ab749327 after a fetch.
+
+280. 2026-12-07 17:57 UTC — v1.23 PUBLISHED on GitHub (second test result: TIC 317134140, Sector 109, PARTIAL). Author's go: asked with the question tool after the verdict of item 279, naming the late check, the wrapper gap, author_journal_check.json (excerpts of the local session record), public items 261-276 with the discarded 2026-12-04 build, and the two non-blocking wording points; answer "Publish now".
+    - Commit 90765ecda97d63e02b161ffc007fb1dffb2fddc5, tag v1.23, release
+      https://github.com/fergmolina/tess-transit-candidates/releases/tag/v1.23. The publish command tested the UTC date
+      (2026-12-07), the manifest and release-notes hashes and origin/main (ab749327) first, and chained every step so that a
+      failure would stop it; none failed.
+    - Verified afterwards from a fresh clone of the tag: 72 of 72 manifest hashes match, manifest b1e7a83f..., HEAD 90765ecd;
+      the commit message has no session link.
+    - Zenodo: the v1.23 record had not appeared at the first query (latest still v1.22, 10.5281/zenodo.24471113); DOI to be
+      logged when it does.
+    - For the next release (public log starts at item 277): results/RECHECK_v1_23.md with both prompts (the superseded one
+      and the one used), item 278's correction to item 276, the validator-return-code sentence for the wrapper summaries.
+
+281. 2026-12-07 17:57 UTC — Scheduled Sector 110 selection check for TIC 317134140 (job 3547cbfa), metadata only: status NONE (no candidates). query_utc 2026-12-07T17:57:55.702634Z; record results/selection_records/317134140/S110/sel_20261207T175755Z.json, SHA-256 d98e2d0564a2222259e9ff6abb77802ef16c8410205e139e307ee11bbbe2c70a. Previous check 2026-12-07T14:55:08Z (item 275). Nothing acquired, downloaded or opened.
+    - Next Sector 110 check due no later than 2026-12-14T17:57:55Z.
+    - This record was made after v1.23 was published (item 280) and is not in it; it goes to the next release.
+
+282. 2026-12-07 18:16 UTC — Zenodo: no v1.23 record yet. The GitHub release was published at 2026-12-07T17:57:01Z; queries of the Zenodo records API by concept DOI up to 18:16:15 UTC and again at the time of this item return v1.22 (10.5281/zenodo.24471113) as the latest version. One request to the concept-DOI page returned HTTP 504 at about 17:59 UTC. Cause not established (Zenodo delay or a failed GitHub hook). Nothing re-triggered; no second release or tag made. Polling continues; the author can see the hook's status on Zenodo's GitHub settings page.
+
+283. 2026-12-07 19:15 UTC — Zenodo: still no v1.23 record at 2026-12-07 19:14:54 UTC, 78 minutes after the GitHub release (polled once a minute from 18:16; latest version still v1.22). Earlier releases appeared within minutes. A failed or dropped GitHub hook is now the likelier explanation; not established. Polling stopped. Nothing re-triggered. Any retry (Zenodo's own re-sync, or a manual upload of the tag's archive as a new version) is a publication step and needs the author's go; the GitHub release v1.23 (commit 90765ecd) stands as published.
+
+284. 2026-12-07 20:23 UTC — Author's decision on the missing Zenodo record, and the plan for v1.23.1. Asked what "rebuild it" should produce (v1.23 is published on GitHub and its bytes cannot be rebuilt), the author chose a new follow-up release, v1.23.1, over a manual Zenodo upload of v1.23 and over waiting.
+    - Zenodo at 2026-12-07 20:23:51 UTC: latest version still v1.22 (10.5281/zenodo.24471113). No v1.23 record 2 h 25 min or more after the
+      GitHub release. Cause not established.
+    - Sector 110 selection check for TIC 317134140 made at this session, metadata only: status NONE. query_utc 2026-12-07T20:23:50.169568Z;
+      record results/selection_records/317134140/S110/sel_20261207T202350Z.json, SHA-256
+      57c3f8748084dbf390e10ddb9c652cccacdc839c00bfb83f3d672b07914630da. Next due no later than seven days after that time.
+    - v1.23.1, documentation only: a correction file for v1.23 (item 276's "all additions"; the wrapper summaries lack the
+      validator return code; the truncated/rounded interval; v1.23 has no Zenodo record at the time of writing); the auditor's
+      re-check of v1.23 with the prompt used and the superseded prompt; dated notes appended to the scoring README and the
+      monitoring README; a README block; the two Sector 110 records made after v1.23; public log items 277-284; CITATION
+      1.23.1. No result, result note, lock, config, scorer, validator, registration or prediction file changes; v1.23 is
+      preserved. Publishing it sends a new release event to Zenodo; whether Zenodo archives it is not known in advance, and
+      v1.23 keeps no DOI of its own unless Zenodo catches up.
+    - Then as usual: self-check, the auditor's check of the exact bytes, the author's go, all on the same UTC day.
+
+285. 2026-12-07 20:26 UTC — v1.23.1 ASSEMBLED locally per item 284 (scripts/assemble_v1_23_1.py, SHA-256 fb01c3d589d8acb9a9c028c794a9073306cb9673d02307c8315206f991f1052b; one run, no stop; public_release HEAD still 90765ecd, nothing committed).
+    - 11 files: 5 changed (CITATION.cff, DECISIONS.md, README.md, monitoring/README.md, the scoring README) and 6 new (the
+      correction file results/corrections/CORRECTION_v1.23_2026-12-07.md, SHA-256
+      0b91b8e0347df559a7a453065cad339b493079e4fc2c88f584a817ba9031dddb; RECHECK_v1_23.md with three temporary paths redacted;
+      the two prompts; the Sector 110 records of 17:57:55 and 20:23:50 UTC). Manifest public_release/MANIFEST_v1.23.1.md,
+      8388c34d84c27d4c53c57af94d7056422b527b86786d07df64613d452d9629eb; release notes zenodo_upload/RELEASE_NOTES_v1.23.1.md,
+      076425e2353bc2891be7bd5e9af448a4d810e0ae4676afd3d58067a185625f92.
+    - Self-check: 11 of 11 manifest hashes match; manifest set equals git changed + untracked; every other file of the v1.23
+      tree byte-identical (asserted against the tree); the two quotation blocks verbatim in the auditor's re-check; scans
+      passed. Public log: items 277-284.
+    - Next Sector 110 check due no later than 2026-12-14T20:23:50Z.
+    - Prompt for the auditor: results/PROMPT_recheck_v1_23_1.txt, SHA-256
+      797b438280c181e75740cf517dd32386301ce7866c192745a7d35e347ae755ef; report expected in results/RECHECK_v1_23_1.md. The
+      check and the author's go must both happen on 2026-12-07 UTC or the release is rebuilt.
+
+286. 2026-12-09 15:47 UTC — Scheduled Sector 110 selection check for TIC 317134140 (job 3547cbfa), metadata only: status NONE (no candidates). query_utc 2026-12-09T15:47:12.583376Z; record results/selection_records/317134140/S110/sel_20261209T154712Z.json, SHA-256 7d588298367e76310fa0fcef5205aae667ecbc36bcc50055a805d00bf203f7ec. Previous check 2026-12-07T20:23:50Z (item 284). Nothing acquired, downloaded or opened.
+    - Next Sector 110 check due no later than 2026-12-16T15:47:12Z.
+    - v1.23.1: the assembly of item 285 is dated 2026-12-07 UTC and was not published that day (no
+      results/RECHECK_v1_23_1.md; public_release HEAD still 90765ecd, the assembly uncommitted). It is stale and must be
+      rebuilt with a new date before any auditor check; this record is not in it.
+    - Zenodo at 2026-12-09 15:47 UTC: latest version still v1.22 (10.5281/zenodo.24471113); no v1.23 record two days after
+      the GitHub release. Nothing re-triggered.
+
+287. 2026-12-10 14:36 UTC — Sector 110 check, Zenodo status, and the v1.23.1 REBUILD PLAN. The author asked "publish it?" on 2026-12-10. The assembly of item 285 cannot be published: it is dated 2026-12-07, was never sent to the auditor and is stale (item 286). It is rebuilt today, then goes to the auditor and to the author for the go, as for every release.
+    - TIC 317134140 Sector 110, metadata only: status NONE. query_utc 2026-12-10T14:35:45.437662Z; record
+      results/selection_records/317134140/S110/sel_20261210T143545Z.json, SHA-256
+      63b0f30b409e1d80f657a1fc5b18e59356dfd55a95ed457fc7af0a8bcfc72737. Next due no later than 2026-12-17T14:35:45Z.
+    - Zenodo at 2026-12-10 14:35:48 UTC: latest version still v1.22 (10.5281/zenodo.24471113). No v1.23 record almost three
+      days after the GitHub release. Cause not established; nothing re-triggered.
+    - Rebuild: public_release reset to v1.23 (90765ecd), the old release notes deleted, scripts/assemble_v1_23_1.py edited and
+      run with the date of the day. Against the 2026-12-07 assembly: two more Sector 110 records (2026-12-09, 2026-12-10)
+      with their intervals and the new due time; the correction file is rewritten as
+      results/corrections/CORRECTION_v1.23_2026-12-10.md (C1-C3 unchanged in substance; C4 updated to today's Zenodo status
+      and saying that this release was first assembled on 2026-12-07); dates, counts and the log range 277-287 updated;
+      a "first assembled 2026-12-07" line in the release notes. The 2026-12-07 correction file, assembler and prompt are kept
+      in results/v1_23_1_build_history/. That assembly was never published.
+    - Unchanged: every file of v1.23 other than the five that receive appended notes or a block.

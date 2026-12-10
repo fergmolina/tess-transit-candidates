@@ -98,3 +98,11 @@ Sector 109 checks continue (last `NONE` at 2026-11-23 13:41:56 UTC); Sector 110 
   floating-point values differ by at most 4.54 × 10⁻¹²). `reproduction/S109/`.
 - Sectors 108 and 109 are two separate results with the same outcome. They are not pooled, and the lock has no combined rule.
 - Sector 110 is not scored yet. Its checks started on 2026-11-30 (last `NONE` at 2026-12-07 14:55:08 UTC).
+
+**Correction and status, 2026-12-10 (v1.23.1).**
+- The "Qualification" line of the Sector 109 note above is incomplete. In the auditor's words, the run wrapper "It also did not stop on a failed validator return code."
+  As before, it did not matter in the run of record (output `PARTIAL`, validator `BOUND`, every return code 0). The same sentence
+  is missing from `results/S109/RESULT_S109.md`, which is not edited. `../corrections/CORRECTION_v1.23_2026-12-10.md`, C2.
+- Sector 110 is still not scored. Four more checks (2026-12-07 17:57:55 and 20:23:50 UTC, 2026-12-09 15:47:12 UTC and
+  2026-12-10 14:35:45 UTC) say `NONE`.
+- The auditor checked the assembled v1.23 before publication: `../reviews_v1_23/RECHECK_v1_23.md`.

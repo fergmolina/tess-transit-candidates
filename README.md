@@ -328,6 +328,21 @@ and `tables/NOTICE_PRIOR_REPORTS_2026-10-21.md`.
   mission's orbit table now gives the end of Sector 112 (`monitoring/README.md`).
 
 
+**Corrections to v1.23, the auditor's re-check, and the archive (2026-12-10 (v1.23.1)).**
+- **What this is:** a documentation-only release. The Sector 109 result (PARTIAL), its result note and every lock, config, scorer,
+  validator, registration and prediction file are unchanged. v1.23 is preserved.
+- **Re-check:** the auditor checked the assembled v1.23 before it was published and gave the verdict "publish these bytes as
+  v1.23" (`reviews_v1_23/RECHECK_v1_23.md`, with the prompt used and an earlier, superseded prompt). It named two minor points,
+  corrected in `corrections/CORRECTION_v1.23_2026-12-10.md`.
+- **Wrapper qualification in the block above:** it is incomplete. In the auditor's words, the wrapper "It also did not stop on a failed validator return code."
+  It did not matter in the run of record.
+- **Log item 276** calls the rebuild of v1.23 "all additions"; it also updated dates, counts, deadlines and wording.
+- **Archive:** v1.23 had no Zenodo record when this release was assembled (GitHub release at 2026-12-07 17:57:01 UTC; Zenodo's
+  latest version was still v1.22 on 2026-12-10 at 14:35:48 UTC). The cause is not established. v1.23 is citable by its tag and commit
+  (`90765ecd`). This release contains all of v1.23.
+- **Monitoring:** four more Sector 110 checks of TIC 317134140 (2026-12-07 to 2026-12-10) say `NONE`.
+
+
 Each `PREREGISTRATION.md` records the ephemeris, the freeze time (UTC) and the SHA-256 of its CSV of predicted transit times.
 Each version's public timestamp is its first public commit or archive. Frozen CSV bytes are preserved. Registration annotations are dated; numerical refinements receive new versions. *(Historical note: one generator-description sentence in `preregistration/TIC89247735/PREREGISTRATION_v3.md` was replaced on 2026-10-18; the numerical freeze did not change.)*
 

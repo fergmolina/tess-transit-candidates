@@ -153,3 +153,23 @@ authors' non-examination statement remains an attestation.
   availability time of every QLP light curve.
 
 Log entries: DECISIONS 261-276.
+
+
+---
+
+## Corrections and new records, 2026-12-10 (v1.23.1)
+
+The work reported here used archive listings and status requests only. This statement is limited to that work; it does not
+supersede the Sector 106 data-availability erratum of 2026-10-20, and the authors' non-examination statement remains an attestation.
+
+- `selection_records_317134140/S110/sel_20261207T175755Z.json`, `sel_20261207T202350Z.json`, `sel_20261209T154712Z.json` and
+  `sel_20261210T143545Z.json`: the seventh to tenth Sector 110 checks, at 2026-12-07 17:57:55 and 20:23:50 UTC, 2026-12-09
+  15:47:12 UTC and 2026-12-10 14:35:45 UTC. All say `NONE`. The intervals after the check of 2026-12-07 14:55:08 UTC are
+  0 d 3 h 2 min, 0 d 2 h 25 min, 1 d 19 h 23 min and 0 d 22 h 48 min. The next check is due no later than 2026-12-17 14:35 UTC. This replaces "The next check is due no later than
+  2026-12-14 14:55 UTC" above.
+- An interval printed two ways: log item 274 says "about 17 h 19 min" for the interval that the note above prints as
+  "0 d 17 h 18 min". It is 17 h 18 min 45 s, rounded in one place and truncated in the other
+  (`../corrections/CORRECTION_v1.23_2026-12-10.md`, C3).
+- Log item 276 calls the rebuild of v1.23 "all additions"; it also updated dates, counts, deadlines and wording (same file, C1).
+
+Log entries: DECISIONS 277-287.
